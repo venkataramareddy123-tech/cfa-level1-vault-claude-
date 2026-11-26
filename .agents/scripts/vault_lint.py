@@ -24,7 +24,6 @@ STUDY_DIRS = ("01_MOC", "02_Subjects", "03_Concepts")
 TABLE_SEP_RE = re.compile(r"^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)+\|?\s*$")
 HEADING_RE = re.compile(r"^#{1,6}\s")
 BULLET_RE = re.compile(r"^(\s*)(?:[-*+]|\d+\.)\s+(.*)$")
-WIKILINK_BACKTICK_RE = re.compile(r"`[^`\n]*\[\[[^\]]+\]\][^`\n]*`")
 EMBED_RE = re.compile(r"!\[\[([^\]]+)\]\]")
 WIKILINK_RE = re.compile(r"(?<!!)\[\[([^\]]+)\]\]")
 URL_RE = re.compile(r"https?://\S+")
@@ -138,9 +137,10 @@ def strip_callout_prefix(line: str) -> Tuple[str, int]:
     return s, depth
 
 
-def mask_inline_code(text: str) -> str:
-    """Replace inline backtick spans with spaces of equal-ish placeholder."""
+def mask_inline_code(text: str) -> Tuple[str, List[str]]:
+    """Replace inline backtick spans with CODE and return (masked_text, code_spans)."""
     out: List[str] = []
+    spans: List[str] = []
     i = 0
     n = len(text)
     while i < n:
@@ -151,12 +151,13 @@ def mask_inline_code(text: str) -> str:
             closer = "`" * run
             end = text.find(closer, i + run)
             if end != -1:
+                spans.append(text[i + run : end])
                 out.append("CODE")
                 i = end + run
                 continue
         out.append(text[i])
         i += 1
-    return "".join(out)
+    return "".join(out), spans
 
 
 def split_table_row(row_text: str) -> List[str]:
@@ -351,12 +352,11 @@ def lint_markdown_note(
             body_records.append((lineno, raw, True))
             continue
 
-        # Check backticked wikilinks before masking inline code
-        if WIKILINK_BACKTICK_RE.search(raw):
-            result.add("ERROR", rel, lineno, "Backticked [[wikilink]] breaks Obsidian linking")
-
-        # Mask inline code spans
-        no_code = mask_inline_code(raw)
+        # Mask inline code spans and check for [[wikilinks]] trapped inside backticks
+        no_code, code_spans = mask_inline_code(raw)
+        for span in code_spans:
+            if "[[" in span and "]]" in span:
+                result.add("ERROR", rel, lineno, "Backticked [[wikilink]] breaks Obsidian linking")
 
         # Check SVG embeds & wikilinks
         for m in EMBED_RE.finditer(no_code):
