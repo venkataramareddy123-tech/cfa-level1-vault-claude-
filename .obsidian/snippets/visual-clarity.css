@@ -1,0 +1,102 @@
+/* Visual clarity, unmistakable headings & generous breathing room */
+
+body {
+  --file-line-width: 880px;
+}
+
+/* Airy vertical rhythm */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  line-height: 1.75;
+}
+
+/* Unmistakable Heading Hierarchy (Reading Mode + Live Preview) */
+.markdown-preview-view h1,
+.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  font-size: 1.7em !important;
+  font-weight: 800 !important;
+  color: #f9fafb !important;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #374151;
+  margin-bottom: 18px !important;
+}
+
+.markdown-preview-view h2,
+.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  font-size: 1.35em !important;
+  font-weight: 700 !important;
+  color: #7dd3fc !important;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #2d3748;
+  margin-top: 34px !important;
+  margin-bottom: 14px !important;
+}
+
+.markdown-preview-view h3,
+.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  font-size: 1.15em !important;
+  font-weight: 700 !important;
+  color: #6ee7b7 !important;
+  margin-top: 24px !important;
+  margin-bottom: 10px !important;
+}
+
+.markdown-preview-view p,
+.markdown-preview-view li {
+  margin-bottom: 10px;
+  line-height: 1.75;
+}
+
+/* Keep Mermaid diagrams legible without squishing boxes */
+.mermaid {
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.mermaid svg {
+  height: auto !important;
+}
+
+/* Crisp 1:1 large-print SVG diagram embeds in both Live Preview and Reading Mode */
+.markdown-source-view.mod-cm6 .internal-embed.image-embed,
+.markdown-preview-view .internal-embed.image-embed {
+  display: block;
+  width: 100% !important;
+  max-width: 780px !important;
+  margin: 20px auto;
+}
+
+.markdown-source-view.mod-cm6 .internal-embed.image-embed img,
+.markdown-preview-view .internal-embed.image-embed img,
+.markdown-rendered img {
+  display: block;
+  width: 100% !important;
+  max-width: 780px !important;
+  height: auto !important;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+/* Spacious, breathable tables */
+.markdown-rendered table {
+  width: 100%;
+  margin: 18px 0 22px 0;
+}
+
+.markdown-rendered th {
+  font-weight: 700;
+  color: #e5e7eb;
+  padding: 11px 14px;
+}
+
+.markdown-rendered td {
+  padding: 11px 14px;
+  line-height: 1.55;
+  vertical-align: top;
+}
+
+/* Clean spacing around callouts */
+.markdown-rendered .callout {
+  margin: 18px 0;
+  padding: 14px 18px;
+}

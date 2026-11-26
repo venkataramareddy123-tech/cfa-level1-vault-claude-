@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="530" viewBox="0 0 760 530" role="img" aria-label="Seniority Waterfall and Embedded Options Matrix">
+  <rect x="0" y="0" width="760" height="530" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+
+  <!-- Top Panel: Seniority Waterfall -->
+  <rect x="20" y="20" width="720" height="240" rx="10" fill="#1a202c" stroke="#2c3344" stroke-width="1.2"/>
+  <text x="380" y="48" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Priority of Claims (Bankruptcy Liquidation Order)</text>
+
+  <rect x="40" y="66" width="510" height="38" rx="6" fill="#144336" stroke="#10b981" stroke-width="1.3"/>
+  <text x="58" y="91" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">1. Senior Secured Debt (Collateral Claim)</text>
+  <text x="532" y="91" text-anchor="end" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="14">Paid 1st</text>
+
+  <rect x="40" y="114" width="510" height="38" rx="6" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.3"/>
+  <text x="58" y="139" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">2. Senior Unsecured Debt</text>
+  <text x="532" y="139" text-anchor="end" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="14">2nd Claim</text>
+
+  <rect x="40" y="162" width="510" height="38" rx="6" fill="#4a3210" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="58" y="187" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">3. Junior / Subordinated Debt</text>
+  <text x="532" y="187" text-anchor="end" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="14">After Senior</text>
+
+  <rect x="40" y="210" width="510" height="38" rx="6" fill="#4c1d24" stroke="#f87171" stroke-width="1.3"/>
+  <text x="58" y="235" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">4. Equity Shareholders (Residual: E = A - L)</text>
+  <text x="532" y="235" text-anchor="end" fill="#fecaca" font-family="system-ui, -apple-system, sans-serif" font-size="14">Last</text>
+
+  <line x1="585" y1="76" x2="585" y2="236" stroke="#f87171" stroke-width="3"/>
+  <polygon points="578,232 592,232 585,246" fill="#f87171"/>
+  <text x="606" y="146" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Credit Risk ↑</text>
+  <text x="606" y="174" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Req. Yield ↑</text>
+
+  <!-- Bottom Panel: Embedded Options -->
+  <rect x="20" y="278" width="720" height="232" rx="10" fill="#1a202c" stroke="#2c3344" stroke-width="1.2"/>
+  <text x="380" y="306" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Embedded Options (Who Wins &amp; Yield Impact)</text>
+
+  <rect x="40" y="324" width="680" height="52" rx="8" fill="#141820" stroke="#f87171" stroke-width="1.3"/>
+  <text x="58" y="346" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Callable (Issuer Option)</text>
+  <text x="702" y="346" text-anchor="end" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Yield ↑ vs. Straight</text>
+  <text x="58" y="366" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Rates fall ↓ → Issuer buys back early (creates reinvestment risk for investor)</text>
+
+  <rect x="40" y="386" width="680" height="52" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.3"/>
+  <text x="58" y="408" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Putable (Bondholder Option)</text>
+  <text x="702" y="408" text-anchor="end" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Yield ↓ vs. Straight</text>
+  <text x="58" y="428" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Rates rise ↑ → Holder sells back at put price &amp; reinvests at higher market rate</text>
+
+  <rect x="40" y="448" width="680" height="52" rx="8" fill="#141820" stroke="#3b82f6" stroke-width="1.3"/>
+  <text x="58" y="470" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Convertible (Bondholder Option)</text>
+  <text x="702" y="470" text-anchor="end" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Yield ↓ vs. Straight</text>
+  <text x="58" y="490" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Stock rises ↑ → Holder converts bond into issuer equity shares (hybrid security)</text>
+</svg>

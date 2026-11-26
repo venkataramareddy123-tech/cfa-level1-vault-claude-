@@ -1,0 +1,17 @@
+# User PDFs & lecture drops (never overwrite or delete on revert)
+00_Inbox/
+*.pdf
+
+# Temporary processing artifacts & processed lecture archive
+_assets/chunks/
+_assets/previews/
+_assets/processed_slides/
+
+# Volatile Obsidian pane/cursor state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# OS clutter
+.DS_Store
+**/.DS_Store

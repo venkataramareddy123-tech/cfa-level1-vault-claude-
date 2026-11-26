@@ -1,0 +1,8 @@
+{
+  "userIgnoreFilters": [
+    ".agents/",
+    "_assets/",
+    "GEMINI.md"
+  ],
+  "readableLineLength": true
+}

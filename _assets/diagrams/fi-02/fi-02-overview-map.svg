@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-label="Fixed-Income Cash Flows and Types Visual Map">
+  <rect x="0" y="0" width="760" height="440" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+  <text x="380" y="38" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Fixed-Income Cash Flows &amp; Types — Chapter Map</text>
+
+  <!-- Pillar 1: Principal Repayment Schedules -->
+  <rect x="20" y="60" width="720" height="110" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="60" width="215" height="110" rx="10" fill="#1e3a5f"/>
+  <rect x="215" y="60" width="20" height="110" fill="#1e3a5f"/>
+  <text x="128" y="108" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Principal</text>
+  <text x="128" y="132" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Schedules</text>
+  <text x="252" y="96" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Bullet (100% par at maturity)</text>
+  <text x="502" y="96" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Partially Amortizing (Balloon)</text>
+  <text x="252" y="138" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Fully Amortizing (Balance → $0)</text>
+  <text x="502" y="138" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Interest ↓ while Principal ↑</text>
+
+  <!-- Pillar 2: Early Retirement & Tranching -->
+  <rect x="20" y="186" width="720" height="110" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="20" y="186" width="215" height="110" rx="10" fill="#144336"/>
+  <rect x="215" y="186" width="20" height="110" fill="#144336"/>
+  <text x="128" y="234" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Sinking Fund</text>
+  <text x="128" y="258" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">&amp; Waterfall</text>
+  <text x="252" y="222" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Sinking Fund Cuts Credit Risk</text>
+  <text x="502" y="222" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• ABS/MBS Waterfall Tranches</text>
+  <text x="252" y="264" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Early Call → Reinvestment Risk</text>
+  <text x="502" y="264" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Senior → Mezz → Junior Flow</text>
+
+  <!-- Pillar 3: Variable & Contingent Coupons -->
+  <rect x="20" y="312" width="720" height="110" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="20" y="312" width="215" height="110" rx="10" fill="#4a3210"/>
+  <rect x="215" y="312" width="20" height="110" fill="#4a3210"/>
+  <text x="128" y="360" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Variable &amp;</text>
+  <text x="128" y="384" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Contingent</text>
+  <text x="252" y="348" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• FRNs: MRR + Spread (bps)</text>
+  <text x="502" y="348" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Credit-Linked &amp; Lev. Loans</text>
+  <text x="252" y="390" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Step-Up Scheduled Increases</text>
+  <text x="502" y="390" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• PIK, Deferred, Zero &amp; TIPS</text>
+</svg>

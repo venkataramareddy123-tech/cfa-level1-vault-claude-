@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-label="Discount vs Par vs Premium Bond Pricing">
+  <rect x="0" y="0" width="760" height="270" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+  <text x="380" y="36" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Market Price vs. Face Value ($1,000 Par · 5% Coupon)</text>
+
+  <!-- Card 1: Discount -->
+  <rect x="20" y="58" width="228" height="190" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="20" y="58" width="228" height="40" rx="10" fill="#4a3210"/>
+  <rect x="20" y="82" width="228" height="16" fill="#4a3210"/>
+  <text x="134" y="84" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">DISCOUNT ($950)</text>
+  <text x="134" y="128" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Price &lt; Par</text>
+  <text x="134" y="156" text-anchor="middle" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Yield &gt; 5% Coupon</text>
+  <line x1="38" y1="176" x2="230" y2="176" stroke="#2c3344" stroke-width="1"/>
+  <text x="134" y="202" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Market rates rose</text>
+  <text x="134" y="224" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">or credit risk rose</text>
+
+  <!-- Card 2: Par -->
+  <rect x="266" y="58" width="228" height="190" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="266" y="58" width="228" height="40" rx="10" fill="#1e3a5f"/>
+  <rect x="266" y="82" width="228" height="16" fill="#1e3a5f"/>
+  <text x="380" y="84" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">PAR ($1,000)</text>
+  <text x="380" y="128" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Price = Par</text>
+  <text x="380" y="156" text-anchor="middle" fill="#60a5fa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Yield = 5% Coupon</text>
+  <line x1="284" y1="176" x2="476" y2="176" stroke="#2c3344" stroke-width="1"/>
+  <text x="380" y="202" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Required yield</text>
+  <text x="380" y="224" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">equals coupon rate</text>
+
+  <!-- Card 3: Premium -->
+  <rect x="512" y="58" width="228" height="190" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="512" y="58" width="228" height="40" rx="10" fill="#144336"/>
+  <rect x="512" y="82" width="228" height="16" fill="#144336"/>
+  <text x="626" y="84" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">PREMIUM ($1,050)</text>
+  <text x="626" y="128" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">Price &gt; Par</text>
+  <text x="626" y="156" text-anchor="middle" fill="#34d399" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Yield &lt; 5% Coupon</text>
+  <line x1="530" y1="176" x2="722" y2="176" stroke="#2c3344" stroke-width="1"/>
+  <text x="626" y="202" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Market rates fell</text>
+  <text x="626" y="224" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">below 5% coupon</text>
+</svg>
