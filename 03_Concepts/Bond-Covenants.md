@@ -2,9 +2,10 @@
 topic: Bond Covenants & Indentures
 subject: Fixed Income
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: Schweser 2020 R42, R47
 sources:
-  - SchweserNotes 2020 Book 4 — Reading 42 (p.234–235), Reading 47 (p.349)
+  - SchweserNotes 2020 Book 4 — Reading 42 (p.234–235, 238, 248), Reading 47 (p.349)
   - PW FIN-X Fixed Income Lecture 01 & Lecture 02 (Slides 14–19)
 tags:
   - concept
@@ -37,13 +38,13 @@ Negative covenants commonly cap asset sales and leasebacks, double-pledging coll
 | Clause | Protection | Exam Nuance |
 | :--- | :--- | :--- |
 | Cross-Default | Default elsewhere triggers default here | Subsidiary default may not hit parent |
-| Pari Passu | Equal ranking within same debt tier | `B1` senior $\downarrow$ vs. `B5` junior $\uparrow$ |
+| Pari Passu | Equal ranking within same debt tier | `Bond 1` senior vs. `Bond 5` junior |
 | Restricted Subsidiaries | Sub cash flows back parent debt | Avoids structural subordination |
 
 | Debt & Control Clause | Protection | Exam Nuance |
 | :--- | :--- | :--- |
 | Limitations on Liens | Caps new secured debt | Protects unsecured recovery rate |
-| Change of Control Put | Redeem at premium on merger/takeover | IG bonds require downgrade below IG |
+| Change of Control Put | Redeem at premium on merger | IG bonds require downgrade below IG |
 | Incurrence Test | Action allowed only if ratio passes | e.g., $\text{Debt}/\text{EBITDA} < \text{limit}$ |
 
 ---
@@ -53,13 +54,21 @@ Negative covenants commonly cap asset sales and leasebacks, double-pledging coll
 > [!tip] Design Balance (`p.234`)
 > Covenants protect bondholders without handcuffing management from pursuing profitable opportunities. *(Bank covenants are tighter than bond covenants.)*
 
-> [!question]- Q1: Requiring a borrower to insure and maintain physical assets is an example of:
+> [!question]- Q1: A bond's indenture:
+> - A. Contains its covenants
+> - B. Is the same as a debenture
+> - C. Relates only to interest and principal
+>
+> > [!success]- Answer & Breakdown
+> > Correct Answer: A (`Quiz 42.1 Q2`) — The indenture (trust deed) is the legal contract containing covenants, collateral, and trustee terms.
+
+> [!question]- Q2: Requiring a borrower to insure and maintain physical assets is an example of:
 > - A. An affirmative covenant
 > - B. A negative covenant
 > - C. A cross-default clause
 >
 > > [!success]- Answer & Breakdown
-> > Correct Answer: A (`Quiz 42.1 Q3`) — Positive administrative duty = affirmative covenant.
+> > Correct Answer: A (`Quiz 42.1 Q3`) — Positive administrative duties on the borrower are affirmative covenants.
 
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Fixed-Income-Issuers-and-Credit]] · [[CFA-Level-1-Roadmap]]

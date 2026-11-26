@@ -2,9 +2,10 @@
 topic: Zero-Coupon Bonds (Pure Discount Bonds)
 subject: Fixed Income
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: Schweser 2020 R42, R44
 sources:
-  - SchweserNotes 2020 Book 4 — Reading 42 (p.233–234, 237–238, 248), Reading 44 (p.277–278, 286)
+  - SchweserNotes 2020 Book 4 — Reading 42 (p.233–234, 237–238, 248), Reading 44 (p.266–268, 277–278, 286, 289)
   - PW FIN-X Fixed Income Lecture 01
 tags:
   - concept
@@ -31,24 +32,27 @@ $$\text{Price} = \frac{\text{Par}}{\left(1 + \frac{\text{YTM}}{2}\right)^{2N}} \
 | Reinvestment Risk | Zero (nothing to reinvest) | Positive |
 | Price Sensitivity | Highest (all CF at maturity) | Lower |
 | Pull-to-Par | Price steadily accretes to par | Discount rises / premium falls to par |
-| STRIPS / Matching | Treasury zeros = Spot Rates ($S_t$) | Used to match pension/insurer liabilities |
+| STRIPS / Matching | Treasury zeros = Spot Rates ($S_t$) | Used to match liability horizons |
 
 ---
 
-## 2. Worked Examples (Click to Expand)
+## 2. Worked Examples & BA II Plus Pitfalls (`Click to Expand`)
+
+> [!warning] Two Critical `BA II Plus` Pitfalls
+> Always run `2ND CLR TVM` so residual `PMT` values don't corrupt zero-coupon answers, and set `P/Y = 1` so `N` and `I/Y` match semiannual periods cleanly.
 
 > [!example]- Example 1: Issue Discount Intuition (`Schweser R42, p.234`)
-> 10-year, `$1,000` par zero-coupon bond yielding `7%` (semiannual basis):
+> `10`-year, `$1,000` par zero-coupon bond yielding `7%` (semiannual basis):
 >
-> `N = 20` · `I/Y = 3.5` · `PMT = 0` · `FV = 1000` $\implies$ `CPT PV = -$502.57` ($\approx \mathbf{\$500}$).
+> `2ND CLR TVM` (`P/Y = 1`) $\implies$ `N = 20` · `I/Y = 3.5` · `PMT = 0` · `FV = 1000` $\implies$ `CPT PV = -$502.57` ($\approx \mathbf{\$500}$).
 
 > [!example]- Example 2: Semiannual YTM (`Schweser Quiz 44.3 Q2, p.277`)
-> 15-year, `$1,000` par zero-coupon bond trading at `$331.40`:
+> `15`-year, `$1,000` par zero-coupon bond trading at `$331.40`:
 >
-> | Step | BA II Plus | Result |
+> | Step | BA II Plus (`2ND CLR TVM`, `P/Y = 1`) | Result |
 > | :--- | :--- | :--- |
 > | 1. Periods | $15 \times 2$ | `N = 30` |
-> | 2. Solve 6m Rate | `PV = -331.40`, `PMT = 0`, `FV = 1000` | `I/Y = 3.750%` |
+> | 2. Solve `6m` Rate | `PV = -331.40`, `PMT = 0`, `FV = 1000` | `I/Y = 3.750%` |
 > | 3. Annualize | $3.750\% \times 2$ | `7.500%` |
 
 ---
@@ -57,28 +61,30 @@ $$\text{Price} = \frac{\text{Par}}{\left(1 + \frac{\text{YTM}}{2}\right)^{2N}} \
 
 | Bond Type | Annual Tax Rule | Basis Effect |
 | :--- | :--- | :--- |
-| OID / Zero-Coupon | Accretion taxed yearly as interest *(zero cash!)* | Basis steps up yearly (no double tax) |
+| OID / Zero-Coupon | Accretion taxed yearly as interest | Basis steps up yearly (no double tax) |
 | Premium Bond | Symmetric amortization (where allowed) | Reduces taxable coupon income |
+
+Full global markets & OID taxation quiz: [[Bond-Markets-and-Taxation]]
 
 ---
 
 ## 4. Self-Check Recall
 
-> [!question]- Q1: A 15-year, `$1,000` par zero-coupon bond trades at `$331.40`. Its semiannual-compounded YTM is closest to:
+> [!question]- Q1: A `15`-year, `$1,000` par zero-coupon bond trades at `$331.40`. Its semiannual-compounded YTM is closest to:
 > - A. `3.750%`
 > - B. `5.151%`
 > - C. `7.500%`
 >
 > > [!success]- Answer & Breakdown
-> > Correct Answer: C (`Quiz 44.3 Q2`) — Double the 6-month rate (`3.750% × 2`) = `7.500%`.
+> > Correct Answer: C (`Quiz 44.3 Q2`) — Double the `6`-month rate (`3.750% × 2`) = `7.500%`.
 
-> [!question]- Q2: Holding a pure-discount bond to maturity is taxed as:
-> - A. Interest income taxed annually over its life
-> - B. Long-term capital gain only at maturity
-> - C. Tax-exempt income
+> [!question]- Q2: A `$1,000`, `5%`, `20`-year annual bond yields `6.5%`. Over the next `3` years at unchanged YTM, price rises by:
+> - A. `$13.62`
+> - B. `$13.78`
+> - C. `$13.96`
 >
 > > [!success]- Answer & Breakdown
-> > Correct Answer: A (`Quiz 42.1 Q4`) — OID accretion is ordinary interest income yearly.
+> > Correct Answer: A (`Quiz 44.1 Q4`) — Constant-yield pull-to-par moves price from `$834.72` (`N=20`) to `$848.34` (`N=17`), a `+$13.62` gain.
 
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Yield-Curve]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Bond-Markets-and-Taxation]] · [[Yield-Curve]] · [[CFA-Level-1-Roadmap]]

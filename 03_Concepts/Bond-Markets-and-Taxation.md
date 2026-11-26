@@ -2,7 +2,8 @@
 topic: Bond Markets, Currencies & Taxation
 subject: Fixed Income
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: Schweser 2020 R42
 sources:
   - SchweserNotes 2020 Book 4 — Reading 42 (pp.234–238, 246–248)
 tags:
@@ -23,9 +24,9 @@ tags:
 | Type | Issuer & Trading Market | Currency | Key Rule |
 | :--- | :--- | :--- | :--- |
 | Domestic | Home issuer in home market | Home currency | Local regulator governs |
-| Foreign | Foreign issuer in host national market | Host currency | Yankee (USD in US) · Panda (Yuan in China) |
-| Eurobond | Outside any single country's jurisdiction | Differs from country sold | Less regulation, NOT euro-only |
-| Global | Foreign national market + Eurobond market | Any major currency | Broadest multi-market trading |
+| Foreign | Foreign issuer in host market | Host currency | Yankee (USD in US) · Panda (Yuan in China) |
+| Eurobond | Outside single-country jurisdiction | Differs from country sold | Less regulation, NOT euro-only |
+| Global | Foreign market + Eurobond market | Any major currency | Broadest multi-market trading |
 
 Bearer vs. Registered Form:
 
@@ -44,7 +45,7 @@ Bearer vs. Registered Form:
 | :--- | :--- | :--- |
 | Single-Currency | Coupons + principal in one currency | Volatile-currency issuers borrow in USD / EUR |
 | Dual-Currency | Coupons in Currency A, par in B | Matches issuer cash flows across currencies |
-| Currency-Option | Bondholder chooses between two currencies | Valuable investor option $\implies$ lower yield |
+| Currency-Option | Bondholder picks payment currency | Valuable investor option $\implies$ lower yield |
 
 ---
 
@@ -52,10 +53,12 @@ Bearer vs. Registered Form:
 
 | Tax Item | Standard Tax Treatment | Critical Exam Trap |
 | :--- | :--- | :--- |
-| Coupon Interest | Taxed as ordinary income | U.S. municipal bonds usually exempt (fed + home state) |
+| Coupon Interest | Taxed as ordinary income | U.S. munis usually exempt (fed + state) |
 | Pre-Maturity Sale | Capital gain or loss | Long-term holdings get lower tax rates |
-| Original Issue Discount (OID) | Accretion taxed yearly as interest | Taxed without cash! Basis rises to avoid double tax |
-| Premium Bonds | Symmetric amortization (where allowed) | Reduces taxable portion of annual coupons |
+| Original Issue Discount | Accretion taxed yearly as interest | Taxed without cash, basis rises yearly |
+| Premium Bonds | Symmetric amortization (if allowed) | Cuts taxable portion of annual coupons |
+
+Deep dive on pure-discount pricing: [[Zero-Coupon-Bonds]]
 
 ---
 
@@ -64,10 +67,10 @@ Bearer vs. Registered Form:
 > [!question]- Q1: A dual-currency bond pays coupon interest in a currency:
 > - A. Of the bondholder's choice
 > - B. Other than the issuer's home currency
-> - C. Other than the currency in which it repays principal
+> - C. Other than the currency it repays principal
 >
 > > [!success]- Answer & Breakdown
-> > Correct Answer: C (`Quiz 42.1 Q1`) — Coupons in one currency, principal in another.
+> > Correct Answer: C (`Quiz 42.1 Q1`) — Coupons pay in one currency and principal repays in another.
 
 > [!question]- Q2: Holding a pure-discount bond to maturity is taxed as:
 > - A. Capital gain at maturity
@@ -75,7 +78,7 @@ Bearer vs. Registered Form:
 > - C. Tax-exempt income
 >
 > > [!success]- Answer & Breakdown
-> > Correct Answer: B (`Quiz 42.1 Q4`) — OID accretion is imputed as annual interest income.
+> > Correct Answer: B (`Quiz 42.1 Q4`) — OID accretion is imputed as annual interest income with matching annual basis step-up.
 
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Zero-Coupon-Bonds]] · [[Fixed-Income-Issuers-and-Credit]] · [[CFA-Level-1-Roadmap]]

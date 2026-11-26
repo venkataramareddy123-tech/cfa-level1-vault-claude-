@@ -2,9 +2,10 @@
 topic: Contingency Provisions (Embedded Options)
 subject: Fixed Income
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: Schweser 2020 R42, R44
 sources:
-  - SchweserNotes 2020 Book 4 — Reading 42 (p.241–245, 247–248), Reading 44 (p.274–275)
+  - SchweserNotes 2020 Book 4 — Reading 42 (p.241–245, 247–248), Reading 44 (p.274–275, 277)
   - PW FIN-X Fixed Income Lecture 01 (Slides 24–25)
 tags:
   - concept
@@ -28,9 +29,9 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 | Feature | Callable | Putable | Convertible |
 | :--- | :--- | :--- | :--- |
 | Holder | Issuer | Bondholder | Bondholder |
-| Trigger | Rates fall $\downarrow$ (`L1`: call `1020` yr 7) | Rates rise $\uparrow$ (`4% → 7%`, put `980` yr 6) | Stock rises $\uparrow$ |
+| Trigger | Rates fall (`call 1020 Yr 7`) | Rates rise (`put 980 Yr 6`) | Stock price rises $\uparrow$ |
 | Price & Yield | Lower price · Higher yield | Higher price · Lower yield | Higher price · Lower yield |
-| Notes | Reinvestment risk | Same 3 exercise styles | `5–10y` (straight-bond floor) |
+| Notes | Reinvestment risk | Same `3` exercise styles | `5–10y` (straight floor) |
 
 ---
 
@@ -41,21 +42,21 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 | Call Protection (Lockout) | Initial years when issuer cannot call |
 | Call Premium & Par Call | Call price drops toward `100` over time |
 | Price Ceiling | Currently callable bond caps at call price |
-| Exercise Styles *(also Putable)* | American (anytime), European (1 date), Bermuda (preset) |
+| Exercise Styles *(also Putable)* | American (anytime), European (1 date), Bermuda |
 
 | Advanced / Hybrid Term | Rule / Exam Key |
 | :--- | :--- |
 | Make-Whole Call | PV of remaining coupons + par (no cap) |
 | Option-Adjusted Yield | Add call value for straight comparison |
 | Yield-to-Worst (YTW) | Lowest of YTM and every yield-to-call |
-| Warrants & CoCos | Equity sweetener / bank auto-conversion on trigger |
+| Warrants & CoCos | Equity sweetener / bank auto-conversion |
 
 ---
 
 ## 3. Worked Examples (Click to Expand)
 
 > [!example]- Example 1: Yield-to-Call & Yield-to-Worst (`Schweser R44, p.275`)
-> 10-yr, 6% SA bond at `$1,020` (`Jan 1, 2014`): callable at `102` after 5y and `100` after 8y.
+> `10`-yr, `6%` SA bond at `$1,020`: callable at `102` after `5y` and `100` after `8y` (`2ND CLR TVM`, `P/Y = 1`).
 >
 > | Measure | BA II Plus (`PMT = 30`, `PV = -1020`) | Annualized (`× 2`) |
 > | :--- | :--- | :--- |
@@ -67,7 +68,7 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 > `$1,000` par, `$40` conversion price, `$50` stock price:
 > - Conversion Ratio: $\$1,000 / \$40 = \mathbf{25\text{ shares}}$.
 > - Conversion Value: $25 \times \$50 = \mathbf{\$1,250}$.
-> - Forced Conversion: Issuer calls below `$1,250` (e.g., at `$1,020`) so holders convert to shares.
+> - Forced Conversion: Issuer calls below `$1,250` (e.g., `$1,020`) so holders convert to shares.
 
 ---
 
@@ -81,5 +82,13 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 > > [!success]- Answer & Breakdown
 > > Correct Answer: B (`Quiz 42.2 Q3`) — Issuer redeems at the call price if market price exceeds it.
 
+> [!question]- Q2: A `4`-year, `7.125%` semiannual bond trades at `102.347%` of par (`$1,000`) and is callable at `101` in `2` years. Its YTC is closest to:
+> - A. `3.167%`
+> - B. `5.664%`
+> - C. `6.334%`
+>
+> > [!success]- Answer & Breakdown
+> > Correct Answer: C (`Quiz 44.3 Q3`) — `N = 4`, `PMT = 35.625`, `PV = -1023.47`, `FV = 1010` $\implies$ `CPT I/Y = 3.167% × 2 = 6.334%`.
+
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Credit-Spread]] · [[CFA-Level-1-Roadmap]]

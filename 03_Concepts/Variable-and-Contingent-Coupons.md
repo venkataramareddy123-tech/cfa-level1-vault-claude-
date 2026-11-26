@@ -2,9 +2,10 @@
 topic: Variable & Contingent Coupon Structures
 subject: Fixed Income
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: Schweser 2020 R42, R43
 sources:
-  - SchweserNotes 2020 Book 4 — Reading 42 (pp.240–241, 245, 247–248), Reading 43 (pp.256, 261)
+  - SchweserNotes 2020 Book 4 — Reading 42 (pp.240–241, 244–245, 247–248), Reading 43 (pp.255–257, 261)
   - PW FIN-X Fixed Income Lecture 02 (Slides 37–41)
 tags:
   - concept
@@ -26,10 +27,10 @@ tags:
 | Structure | Trigger / Rule | Exam Nuance |
 | :--- | :--- | :--- |
 | Step-Up Coupon | Preset rising coupon dates | Usually callable on step-up dates |
-| Credit-Linked Coupon | Rating downgrade / leverage jump | Higher coupon increases issuer default stress |
+| Credit-Linked Coupon | Rating downgrade / leverage jump | Higher coupon increases issuer distress |
 | Payment-in-Kind (PIK) | Pays interest with new bonds | Issued by cash-tight, high-leverage firms |
-| Deferred / Split | `$0` initial grace period | Fits capital projects ramping future cash |
-| Inflation-Linked (TIPS) | Principal or rate scales with CPI | Principal-protected bonds floor payout at par |
+| Deferred / Split | `$0` initial grace period | Fits projects ramping future cash flows |
+| Inflation-Linked (TIPS) | Principal or rate scales with CPI | Principal-protected bonds floor at par |
 
 ---
 
@@ -37,7 +38,7 @@ tags:
 
 Step-up bonds combine rising scheduled coupons with an issuer call option on each step-up date: if market yields stay low, the issuer calls and refinances.
 
-Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`Slide 41`) raise coupons when credit worsens — distinguish them from `R43` Credit-Linked Notes (CLNs).
+Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`Slide 41`) raise coupons when credit worsens — distinct from `R43` Credit-Linked Notes (CLNs).
 
 | Instrument | What Changes on Credit Deterioration | Economic Role |
 | :--- | :--- | :--- |
@@ -67,7 +68,7 @@ Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`Slide 41`
 > | Instrument | Terms | Behavior |
 > | :--- | :--- | :--- |
 > | Step-Up (`Slide 40`) | `Yr 1–2: 4%`, `Yr 3–4: 5%`, `Yr 5: 6%` | Called if yields stay low |
-> | Leveraged Loan (`Slide 41`) | Starts `MRR + 2.5%` | Jumps to `MRR + 3.0%` if `Debt/EBITDA > 3` |
+> | Leveraged Loan (`Slide 41`) | Starts `MRR + 2.5%` | Jumps to `MRR + 3.0%` (`Debt/EBITDA > 3`) |
 
 > [!example]- Example 2: TIPS Capital-Indexed Math (`Schweser R42, p.241`)
 > `$1,000` par TIPS paying `3%` annual (`1.5%` semiannual). Six-month CPI inflation = `1%`:
@@ -75,28 +76,33 @@ Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`Slide 41`
 > - Adjusted Principal: $\$1,000 \times 1.01 = \$1,010$.
 > - Semiannual Coupon: $\$1,010 \times 1.5\% = \$15.15$ *(protects real purchasing power)*.
 
-> [!example]- Example 3: Deferred Coupon Pattern (`Quiz 42.2 Q1, p.244`)
-> `10`-year bond pays `$0` for `3` years, `$229.25` catch-up at Year `3`, then `$35` semiannually for `7` years plus `$1,000` at maturity.
-
 ---
 
 ## 4. Self-Check Recall
 
-> [!question]- Q1: Why is a step-up coupon bond typically callable by the issuer?
+> [!question]- Q1: A `10`-year bond pays `$0` for `3` years, `$229.25` in Year `3`, then `$35` semiannually. This is a:
+> - A. Step-up bond
+> - B. Zero-coupon bond
+> - C. Deferred-coupon bond
+>
+> > [!success]- Answer & Breakdown
+> > Correct Answer: C (`Quiz 42.2 Q1`) — Regular coupons are deferred for an initial grace period before the accrued `$229.25` catch-up payment.
+
+> [!question]- Q2: Why is a step-up coupon bond typically callable by the issuer?
 > - A. To force conversion into common stock
-> - B. To refinance if market yields are below the new higher coupon
+> - B. To refinance if yields sit below the higher coupon
 > - C. To adjust principal for CPI inflation
 >
 > > [!success]- Answer & Breakdown
 > > Correct Answer: B (`R42 p.240`) — Issuer calls on the step-up date whenever market borrowing rates sit below the scheduled higher coupon.
 
-> [!question]- Q2: Which inflation-indexed bond keeps the coupon rate fixed and scales principal by CPI?
+> [!question]- Q3: Which inflation-indexed bond keeps the coupon rate fixed and scales principal by CPI?
 > - A. Interest-indexed bond
 > - B. Capital-indexed bond (TIPS)
 > - C. Indexed-zero bond
 >
 > > [!success]- Answer & Breakdown
-> > Correct Answer: B (`R42 p.241`) — TIPS adjust par value with inflation, so the fixed real coupon rate pays more nominal dollars.
+> > Correct Answer: B (`R42 p.241`) — TIPS adjust par value with inflation so the fixed real coupon rate pays more nominal dollars.
 
 ## Appears In
-- [[FI-02-Cash-Flows-and-Types]] · [[FI-02-Cheat-Sheet]] · [[Floating-Rate-Notes]] · [[FI-01-Instrument-Features]] · [[CFA-Level-1-Roadmap]]
+- [[FI-02-Cash-Flows-and-Types]] · [[FI-02-Cheat-Sheet]] · [[Floating-Rate-Notes]] · [[Fixed-Income-Issuers-and-Credit]] · [[CFA-Level-1-Roadmap]]

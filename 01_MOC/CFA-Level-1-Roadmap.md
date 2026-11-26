@@ -3,6 +3,7 @@ topic: Course Master Roadmap
 subject: Overview
 status: active
 los_verified: false
+curriculum_ref: Schweser 2020 Books 1–5
 tags:
   - moc
   - roadmap
@@ -13,7 +14,7 @@ tags:
 > [!info] Exam Overview & Syllabus Source
 > Lecture 1 Slide Overview: `180` MCQs (`90` AM + `90` PM), Fixed Income weight shown as `11–14%`.
 >
-> Curriculum Status: Fixed Income Readings 42, 43, 45, 46 verified via SchweserNotes 2020 Book 4 (verify current weights against CFAI syllabus).
+> Curriculum Reference: SchweserNotes 2020 Book 4 (`Readings 42–47`, `los_verified: false` until current CFAI syllabus added).
 
 ## Subject Folders
 
@@ -29,18 +30,18 @@ tags:
 
 ### Asset Classes & Portfolio (`06–10`)
 
-| # | Subject | Folder | Chapter Guides |
-| :--- | :--- | :--- | :--- |
-| 06 | Equity Investments | `02_Subjects/06_Equity_Investments/` | Not started |
-| 07 | Fixed Income | `02_Subjects/07_Fixed_Income/` | [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[FI-02-Cash-Flows-and-Types]] · [[FI-02-Cheat-Sheet]] |
-| 08 | Derivatives | `02_Subjects/08_Derivatives/` | Not started |
-| 09 | Alternative Investments | `02_Subjects/09_Alternative_Investments/` | Not started |
-| 10 | Portfolio Management | `02_Subjects/10_Portfolio_Management/` | Not started |
+| # | Subject | Folder | Chapter Notes | Cheat Sheets |
+| :--- | :--- | :--- | :--- | :--- |
+| 06 | Equity Investments | `02_Subjects/06_Equity_Investments/` | Not started | Not started |
+| 07 | Fixed Income | `02_Subjects/07_Fixed_Income/` | [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] | [[FI-01-Cheat-Sheet]] · [[FI-02-Cheat-Sheet]] |
+| 08 | Derivatives | `02_Subjects/08_Derivatives/` | Not started | Not started |
+| 09 | Alternative Investments | `02_Subjects/09_Alternative_Investments/` | Not started | Not started |
+| 10 | Portfolio Management | `02_Subjects/10_Portfolio_Management/` | Not started | Not started |
 
 ## Concept Guides (`03_Concepts/`)
 
 - Instruments: [[Floating-Rate-Notes]] · [[Zero-Coupon-Bonds]] · [[Contingency-Provisions]] · [[Amortizing-and-Sinking-Fund-Bonds]] · [[Variable-and-Contingent-Coupons]]
 
-- Markets & Risk: [[Bond-Markets-and-Taxation]] · [[Securitization-and-Credit-Enhancement]] · [[Bond-Covenants]]
+- Markets & Risk: [[Bond-Markets-and-Taxation]] · [[Securitization-and-Credit-Enhancement]] · [[Bond-Covenants]] · [[Fixed-Income-Issuers-and-Credit]]
 
 - Yields & Curves: [[Yield-Curve]] · [[Credit-Spread]]

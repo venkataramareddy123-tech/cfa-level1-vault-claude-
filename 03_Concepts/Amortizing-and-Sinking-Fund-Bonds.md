@@ -2,7 +2,8 @@
 topic: Amortizing, Balloon & Sinking Fund Bonds
 subject: Fixed Income
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: Schweser 2020 R42, R43, R45, R46
 sources:
   - SchweserNotes 2020 Book 4 — Reading 42 (pp.238–240, 247), Reading 43 (pp.255, 258, 261, 263), Reading 45 (pp.295–296), Reading 46 (pp.316–317)
   - PW FIN-X Fixed Income Lecture 02 (Slides 20–34)
@@ -33,14 +34,19 @@ tags:
 
 ---
 
-## 2. Period-by-Period Amortization Math (`Slides 22–30`)
+## 2. Amortization Math & BA II Plus Workflow (`Slides 22–30`)
 
-In any fixed-payment amortizing structure, the interest share falls each period as remaining principal drops, freeing more cash for principal paydown.
+In fixed-payment amortizing loans, each period's interest share drops as balance falls, leaving more cash for principal paydown.
 
 $$\text{Interest}_t = r \times \text{Opening Balance}_t \qquad \text{Principal Repaid}_t = \text{PMT} - \text{Interest}_t$$
 
-> [!example]- Example 1: Fully Amortizing 5-Year Schedule (`$1,000`, `5%` — `Slides 23–25`)
-> BA II Plus: `N = 5`, `I/Y = 5`, `PV = -1000`, `FV = 0` $\implies$ `CPT PMT = $230.97` *(Yr 5 `$230.98` closes `$0.01` rounding)*.
+> [!warning] BA II Plus Sign Convention & Setup
+> Always run `2ND CLR TVM` and verify `P/Y = 1` before solving. Keep `PV` opposite in sign to `PMT` and `FV` (`PV = -1000`, `PMT > 0`, `FV >= 0` for lender view).
+
+> [!example]- Example 1: Fully Amortizing 5-Year Schedule & `2ND AMORT` (`$1,000`, `5%`)
+> TVM keys: `N = 5`, `I/Y = 5`, `PV = -1000`, `FV = 0` $\implies$ `CPT PMT = $230.97` *(Yr 5 `$230.98` closes `$0.01` rounding)*.
+>
+> `2ND AMORT` for Year 1: `P1 = 1` `ENTER` `↓` `P2 = 1` `ENTER` $\implies$ `↓ BAL = -819.03`, `↓ PRN = 180.97`, `↓ INT = 50.00`.
 >
 > | Year | Beginning Bal | Payment | Interest (`5%`) | Principal Repaid | Ending Bal |
 > | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -51,7 +57,7 @@ $$\text{Interest}_t = r \times \text{Opening Balance}_t \qquad \text{Principal R
 > | 5 | `$219.99` | `$230.98` | `$11.00` | `$219.99` | `$0` |
 
 > [!example]- Example 2: Partially Amortizing with `$200` Balloon (`Slides 28–30`)
-> BA II Plus: `N = 5`, `I/Y = 5`, `PV = -1000`, `FV = 200` $\implies$ `CPT PMT = $194.78`.
+> TVM keys: `N = 5`, `I/Y = 5`, `PV = -1000`, `FV = 200` $\implies$ `CPT PMT = $194.78` *(same sign for `PMT` and `FV`!)*.
 >
 > | Year | Beginning Bal | Regular PMT | Interest (`5%`) | Principal Repaid | Ending Bal |
 > | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -63,7 +69,7 @@ $$\text{Interest}_t = r \times \text{Opening Balance}_t \qquad \text{Principal R
 
 ---
 
-## 3. Sinking Funds, Serial Bonds & Reinvestment Risk (`LOS 42.e, 43.g, 46.a`)
+## 3. Sinking Funds, Serial Bonds & Reinvestment Risk (`LOS 42.e, 43.g, 46.k`)
 
 ![[_assets/diagrams/fi-02/fi-02-sinking-fund-reinvestment.svg|760]]
 
@@ -81,7 +87,9 @@ Reinvestment risk is the uncertainty that early cash flows (coupons or sinking f
 > | :--- | :--- | :--- |
 > | Sinking Fund (`Slide 32`) | `$300M` issue, `20y`, `$20M/yr` from Yr `6` | `5`-year grace, full retirement by Yr `20` |
 > | Reinvestment (`Slide 34`) | `8%` bond called early at `5%` rates | Proceeds reinvested at lower `5%` yield |
-> | Horizon (`R46`) | Short `1y` vs. `3y` hold-to-maturity | Short = price risk · Long = reinvestment |
+> | Horizon (`R46 p.317`) | Short vs. hold-to-maturity horizon | Short = price risk · Long = reinvestment |
+
+Deep dive on horizon risk trade-off: [[Fixed-Income-Issuers-and-Credit]]
 
 ---
 
