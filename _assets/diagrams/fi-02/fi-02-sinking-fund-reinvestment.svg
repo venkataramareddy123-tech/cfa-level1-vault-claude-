@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-label="Sinking Fund Redemption Timeline and Reinvestment Risk">
-  <rect x="0" y="0" width="760" height="470" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="580" viewBox="0 0 760 580" role="img" aria-label="Sinking Fund Redemption Timeline and Reinvestment Risk">
+  <rect x="0" y="0" width="760" height="580" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
 
   <!-- Top Panel: Sinking Fund Timeline -->
   <rect x="20" y="20" width="720" height="196" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.4"/>
@@ -32,27 +32,23 @@
 
   <text x="380" y="196" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="15">Retires $20M/yr × 15 yrs = $300M total → Lower credit risk &amp; maturity burden</text>
 
-  <!-- Bottom Left: Rates Fall -> Random Call & Reinvestment Risk -->
-  <rect x="20" y="234" width="350" height="216" rx="10" fill="#1a202c" stroke="#f87171" stroke-width="1.4"/>
-  <rect x="20" y="234" width="350" height="40" rx="10" fill="#4c1d24"/>
-  <rect x="20" y="258" width="350" height="16" fill="#4c1d24"/>
-  <text x="195" y="260" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Rates Fall ↓ (8% → 5%)</text>
+  <!-- Middle Stacked Panel: Rates Fall -> Random Call & Reinvestment Risk -->
+  <rect x="20" y="232" width="720" height="158" rx="10" fill="#1a202c" stroke="#f87171" stroke-width="1.4"/>
+  <rect x="20" y="232" width="720" height="40" rx="10" fill="#4c1d24"/>
+  <rect x="20" y="256" width="720" height="16" fill="#4c1d24"/>
+  <text x="380" y="258" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Scenario 1: Market Rates Fall ↓ (8% → 5%)</text>
 
-  <text x="38" y="304" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Market Price &gt; Par (Redemption Price)</text>
-  <text x="38" y="336" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Trustee calls bonds randomly at Par</text>
-  <text x="38" y="368" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">• Loss vs. market price +</text>
-  <text x="52" y="392" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Forced to reinvest @ 5% (not 8%)</text>
-  <text x="38" y="426" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Result: High Reinvestment Risk</text>
+  <text x="42" y="302" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Market Price rises above Par, so the trustee randomly calls bonds at Par</text>
+  <text x="42" y="334" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">• Holder loses market upside and must reinvest early principal at 5% instead of 8%</text>
+  <text x="42" y="368" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Result: High Reinvestment Risk for Bondholders</text>
 
-  <!-- Bottom Right: Rates Rise -> Open-Market Buyback -->
-  <rect x="390" y="234" width="350" height="216" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.4"/>
-  <rect x="390" y="234" width="350" height="40" rx="10" fill="#144336"/>
-  <rect x="390" y="258" width="350" height="16" fill="#144336"/>
-  <text x="565" y="260" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Rates Rise ↑ (Price &lt; Par)</text>
+  <!-- Bottom Stacked Panel: Rates Rise -> Open-Market Buyback -->
+  <rect x="20" y="406" width="720" height="154" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.4"/>
+  <rect x="20" y="406" width="720" height="40" rx="10" fill="#144336"/>
+  <rect x="20" y="430" width="720" height="16" fill="#144336"/>
+  <text x="380" y="432" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Scenario 2: Market Rates Rise ↑ (Price &lt; Par)</text>
 
-  <text x="408" y="304" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Market Price drops below Par</text>
-  <text x="408" y="336" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Issuer buys bonds in open market</text>
-  <text x="408" y="368" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">• No forced below-market call;</text>
-  <text x="422" y="392" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Retires required par at discount</text>
-  <text x="408" y="426" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Serial Alternative: Exact dates known</text>
+  <text x="42" y="476" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Market Price drops below Par, so the issuer buys bonds cheaply on the open market</text>
+  <text x="42" y="508" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">• Satisfies annual sinking fund obligation at a discount without a forced par call</text>
+  <text x="42" y="540" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Alternative (Serial Bonds): Staggered maturity dates are known upfront</text>
 </svg>

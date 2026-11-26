@@ -2,6 +2,8 @@
   "userIgnoreFilters": [
     ".agents/",
     "_assets/",
+    "00_Inbox/",
+    ".DS_Store",
     "GEMINI.md"
   ],
   "readableLineLength": true

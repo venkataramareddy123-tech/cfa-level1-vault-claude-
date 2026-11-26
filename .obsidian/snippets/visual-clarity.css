@@ -1,4 +1,4 @@
-/* Visual clarity, unmistakable headings & generous breathing room */
+/* Visual clarity, unmistakable headings & generous breathing room (Dark + Light safe) */
 
 body {
   --file-line-width: 880px;
@@ -10,9 +10,9 @@ body {
   line-height: 1.75;
 }
 
-/* Unmistakable Heading Hierarchy (Reading Mode + Live Preview) */
-.markdown-preview-view h1,
-.markdown-source-view.mod-cm6 .HyperMD-header-1 {
+/* Unmistakable Heading Hierarchy — Dark Theme */
+.theme-dark .markdown-preview-view h1,
+.theme-dark .markdown-source-view.mod-cm6 .HyperMD-header-1 {
   font-size: 1.7em !important;
   font-weight: 800 !important;
   color: #f9fafb !important;
@@ -21,8 +21,8 @@ body {
   margin-bottom: 18px !important;
 }
 
-.markdown-preview-view h2,
-.markdown-source-view.mod-cm6 .HyperMD-header-2 {
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-source-view.mod-cm6 .HyperMD-header-2 {
   font-size: 1.35em !important;
   font-weight: 700 !important;
   color: #7dd3fc !important;
@@ -32,11 +32,42 @@ body {
   margin-bottom: 14px !important;
 }
 
-.markdown-preview-view h3,
-.markdown-source-view.mod-cm6 .HyperMD-header-3 {
+.theme-dark .markdown-preview-view h3,
+.theme-dark .markdown-source-view.mod-cm6 .HyperMD-header-3 {
   font-size: 1.15em !important;
   font-weight: 700 !important;
   color: #6ee7b7 !important;
+  margin-top: 24px !important;
+  margin-bottom: 10px !important;
+}
+
+/* Unmistakable Heading Hierarchy — Light Theme */
+.theme-light .markdown-preview-view h1,
+.theme-light .markdown-source-view.mod-cm6 .HyperMD-header-1 {
+  font-size: 1.7em !important;
+  font-weight: 800 !important;
+  color: #111827 !important;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #d1d5db;
+  margin-bottom: 18px !important;
+}
+
+.theme-light .markdown-preview-view h2,
+.theme-light .markdown-source-view.mod-cm6 .HyperMD-header-2 {
+  font-size: 1.35em !important;
+  font-weight: 700 !important;
+  color: #0369a1 !important;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #e5e7eb;
+  margin-top: 34px !important;
+  margin-bottom: 14px !important;
+}
+
+.theme-light .markdown-preview-view h3,
+.theme-light .markdown-source-view.mod-cm6 .HyperMD-header-3 {
+  font-size: 1.15em !important;
+  font-weight: 700 !important;
+  color: #047857 !important;
   margin-top: 24px !important;
   margin-bottom: 10px !important;
 }
@@ -57,27 +88,49 @@ body {
   height: auto !important;
 }
 
-/* Crisp 1:1 large-print SVG diagram embeds in both Live Preview and Reading Mode */
+/* Crisp 1:1 760px SVG embeds without upscaling or double margins */
 .markdown-source-view.mod-cm6 .internal-embed.image-embed,
 .markdown-preview-view .internal-embed.image-embed {
   display: block;
-  width: 100% !important;
-  max-width: 780px !important;
+  width: auto;
+  max-width: min(100%, 760px);
   margin: 20px auto;
 }
 
 .markdown-source-view.mod-cm6 .internal-embed.image-embed img,
-.markdown-preview-view .internal-embed.image-embed img,
-.markdown-rendered img {
+.markdown-preview-view .internal-embed.image-embed img {
   display: block;
-  width: 100% !important;
-  max-width: 780px !important;
+  width: auto;
+  max-width: min(100%, 760px);
+  height: auto !important;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.markdown-rendered > img {
+  display: block;
+  width: auto;
+  max-width: min(100%, 760px);
   height: auto !important;
   margin: 20px auto;
   border-radius: 10px;
 }
 
-/* Spacious, breathable tables */
+/* Scrollable wide MathJax equations */
+mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  padding: 4px 0;
+}
+
+/* Spacious, breathable, horizontally scrollable tables */
+.markdown-rendered .el-table,
+.markdown-source-view.mod-cm6 .cm-table-widget {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
 .markdown-rendered table {
   width: 100%;
   margin: 18px 0 22px 0;
@@ -85,8 +138,15 @@ body {
 
 .markdown-rendered th {
   font-weight: 700;
-  color: #e5e7eb;
   padding: 11px 14px;
+}
+
+.theme-dark .markdown-rendered th {
+  color: #e5e7eb;
+}
+
+.theme-light .markdown-rendered th {
+  color: #1f2937;
 }
 
 .markdown-rendered td {
@@ -95,8 +155,13 @@ body {
   vertical-align: top;
 }
 
-/* Clean spacing around callouts */
+/* Clean spacing around callouts + compact nested MCQ answer callouts */
 .markdown-rendered .callout {
   margin: 18px 0;
   padding: 14px 18px;
+}
+
+.markdown-rendered .callout .callout {
+  margin: 10px 0 4px 0;
+  padding: 10px 14px;
 }

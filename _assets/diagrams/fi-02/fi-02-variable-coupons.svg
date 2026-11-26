@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="550" viewBox="0 0 760 550" role="img" aria-label="Variable and Contingent Coupon Structures">
-  <rect x="0" y="0" width="760" height="550" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="572" viewBox="0 0 760 572" role="img" aria-label="Variable and Contingent Coupon Structures">
+  <rect x="0" y="0" width="760" height="572" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
 
   <!-- Top Panel: FRN Quarterly Reset Math -->
   <rect x="20" y="20" width="720" height="162" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.4"/>
@@ -54,17 +54,17 @@
   <text x="456" y="306" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">• Usually callable on step dates</text>
   <text x="456" y="330" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Called if market yields stay low</text>
 
-  <!-- Bottom Panel: Credit-Linked Coupon -->
-  <rect x="20" y="382" width="720" height="148" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.4"/>
+  <!-- Bottom Panel: Credit-Linked Coupon vs R43 CLN -->
+  <rect x="20" y="382" width="720" height="170" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.4"/>
   <text x="38" y="410" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Credit-Linked Coupon Structures</text>
 
-  <rect x="38" y="426" width="330" height="86" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.2"/>
+  <rect x="38" y="426" width="330" height="108" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.2"/>
   <text x="54" y="452" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Leveraged Loan Ratio Trigger</text>
-  <text x="54" y="476" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Initial: MRR + 2.5%</text>
-  <text x="54" y="498" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">If Debt/EBITDA &gt; 3 → MRR + 3.0%</text>
+  <text x="54" y="478" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Initial: MRR + 2.5%</text>
+  <text x="54" y="502" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">If Debt/EBITDA &gt; 3 → MRR + 3.0%</text>
 
-  <rect x="388" y="426" width="332" height="86" rx="8" fill="#141820" stroke="#f87171" stroke-width="1.2"/>
-  <text x="404" y="452" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Credit-Linked Coupon / Note</text>
-  <text x="404" y="476" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Downgrade (AAA → BB) → Coupon ↑</text>
-  <text x="404" y="498" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="14">Trap: Higher coupon worsens distress</text>
+  <rect x="388" y="426" width="332" height="108" rx="8" fill="#141820" stroke="#f87171" stroke-width="1.2"/>
+  <text x="404" y="452" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Credit-Linked Coupon (R42)</text>
+  <text x="404" y="478" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Downgrade → Coupon ↑ (adds distress)</text>
+  <text x="404" y="502" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">vs. R43 CLN: cuts principal on default</text>
 </svg>

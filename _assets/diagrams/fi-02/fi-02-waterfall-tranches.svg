@@ -3,39 +3,39 @@
   <text x="380" y="36" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">ABS / MBS Waterfall Structure ($410M Pool Example)</text>
 
   <!-- Left Flow Arrow: Cash / Principal Paid Top-Down -->
-  <line x1="74" y1="90" x2="74" y2="338" stroke="#10b981" stroke-width="3.5"/>
-  <polygon points="66,332 82,332 74,348" fill="#10b981"/>
-  <text x="74" y="76" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Principal Paid</text>
-  <text x="74" y="368" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Top-Down</text>
+  <line x1="64" y1="92" x2="64" y2="336" stroke="#10b981" stroke-width="3.5"/>
+  <polygon points="56,330 72,330 64,346" fill="#10b981"/>
+  <text x="64" y="76" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Principal Paid</text>
+  <text x="64" y="368" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Top-Down</text>
 
   <!-- Tranche 1: Senior -->
-  <rect x="142" y="76" width="476" height="84" rx="10" fill="#144336" stroke="#10b981" stroke-width="1.5"/>
-  <text x="162" y="106" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Senior Tranche ($300M)</text>
-  <text x="598" y="106" text-anchor="end" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Highest Priority</text>
-  <text x="162" y="132" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Receives ALL principal first · Highest credit rating · Lowest yield</text>
-  <text x="162" y="150" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="14">Protected up to $110M in pool losses ($80M + $30M buffer)</text>
+  <rect x="128" y="76" width="504" height="84" rx="10" fill="#144336" stroke="#10b981" stroke-width="1.5"/>
+  <text x="148" y="106" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Senior Tranche ($300M)</text>
+  <text x="612" y="106" text-anchor="end" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Highest Priority</text>
+  <text x="148" y="132" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Gets ALL principal first · Top rating · Lowest yield</text>
+  <text x="148" y="150" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="14">Shielded up to $110M in pool losses ($80M + $30M)</text>
 
   <!-- Tranche 2: Mezzanine -->
-  <rect x="142" y="176" width="476" height="84" rx="10" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
-  <text x="162" y="206" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Mezzanine Tranche ($80M)</text>
-  <text x="598" y="206" text-anchor="end" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Middle Priority</text>
-  <text x="162" y="232" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Principal starts only after Senior = $0 · Can still earn interest</text>
-  <text x="162" y="250" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="14">Absorbs losses between $30M and $110M</text>
+  <rect x="128" y="176" width="504" height="84" rx="10" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="148" y="206" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Mezzanine Tranche ($80M)</text>
+  <text x="612" y="206" text-anchor="end" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Middle Priority</text>
+  <text x="148" y="232" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Principal after Senior = $0 · Can still earn interest</text>
+  <text x="148" y="250" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="14">Absorbs defaults between $30M and $110M</text>
 
   <!-- Tranche 3: Junior -->
-  <rect x="142" y="276" width="476" height="84" rx="10" fill="#4a3210" stroke="#f59e0b" stroke-width="1.5"/>
-  <text x="162" y="306" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Junior / First-Loss ($30M)</text>
-  <text x="598" y="306" text-anchor="end" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Lowest Priority</text>
-  <text x="162" y="332" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Paid last on principal · Absorbs first $30M defaults · Highest yield</text>
-  <text x="162" y="350" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="14">Interest payments can still be paid across all three tranches</text>
+  <rect x="128" y="276" width="504" height="84" rx="10" fill="#4a3210" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="148" y="306" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Junior / First-Loss ($30M)</text>
+  <text x="612" y="306" text-anchor="end" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Lowest Priority</text>
+  <text x="148" y="332" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Paid last on principal · First $30M loss · Top yield</text>
+  <text x="148" y="350" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="14">Interest can still pay across all three tranches</text>
 
   <!-- Right Flow Arrow: Losses Absorbed Bottom-Up -->
-  <line x1="686" y1="348" x2="686" y2="100" stroke="#f87171" stroke-width="3.5"/>
-  <polygon points="678,106 694,106 686,90" fill="#f87171"/>
-  <text x="686" y="76" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Default Losses</text>
-  <text x="686" y="368" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Bottom-Up</text>
+  <line x1="696" y1="346" x2="696" y2="102" stroke="#f87171" stroke-width="3.5"/>
+  <polygon points="688,108 704,108 696,92" fill="#f87171"/>
+  <text x="696" y="76" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Default Losses</text>
+  <text x="696" y="368" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Bottom-Up</text>
 
   <!-- Bottom Note -->
   <rect x="20" y="384" width="720" height="40" rx="8" fill="#1a202c" stroke="#2c3344" stroke-width="1"/>
-  <text x="380" y="409" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="15">Key Rule: Total pool risk is unchanged — tranches redistribute timing &amp; credit risk</text>
+  <text x="380" y="409" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="15">Key Rule: Total pool risk stays unchanged — tranches redistribute timing &amp; credit risk</text>
 </svg>
