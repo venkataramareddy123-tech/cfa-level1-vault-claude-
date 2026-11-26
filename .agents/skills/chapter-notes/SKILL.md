@@ -12,7 +12,10 @@ description: >-
 Use this workflow whenever creating or updating notes from one or more class slide PDFs (single lecture or an entire multi-lecture chapter) plus optional textbook/curriculum PDFs and transcripts.
 
 ## References & Tooling
-- **PDF Tooling:** [pdf_helper.swift](./scripts/pdf_helper.swift) (use compiled `./scripts/pdf_helper` if present, else `swift ./scripts/pdf_helper.swift`)
+- **PDF Tooling:** `.agents/skills/chapter-notes/scripts/pdf_helper` (source: [pdf_helper.swift](./scripts/pdf_helper.swift))
+- **SVG Renderer:** `.agents/skills/chapter-notes/scripts/render_svg` (source: [render_svg.swift](./scripts/render_svg.swift)) — always invoke standalone with `BypassSandbox: true`
+- **Deterministic Linter:** `.agents/scripts/vault_lint.py` (run before finalizing; `0` errors required)
+- **Curriculum Page Index:** [schweser-toc.md](./references/schweser-toc.md)
 - **Visual Grammar:** [visual-patterns.md](./references/visual-patterns.md)
 - **Obsidian Templates:** [note-templates.md](./references/note-templates.md)
 
@@ -20,62 +23,68 @@ Use this workflow whenever creating or updating notes from one or more class sli
 
 ## Step 1: Inventory & Preflight All Chapter Sources
 1. Collect every file supplied for the chapter (`00_Inbox/slides/`, `00_Inbox/curriculum/`, `00_Inbox/transcripts/`).
-2. Run `pdf_helper info` on **every** PDF to check page counts, TOC/outlines, and whether each file is image-based or text-searchable.
-3. **Image-based or low-OCR slide PDFs:** Split each deck into `<=10`-page chunks inside `_assets/chunks/<deck_slug>/`:
+2. Run `pdf_helper info <pdf> --quick` on **every** PDF to check page counts and whether each file is `IMAGE_BASED`, `MIXED`, or `TEXT_SEARCHABLE`.
+3. **Split-Chapter & Transcript Triage:** Check whether any single slide deck closes a prior chapter before opening a new chapter, and match any supplied transcripts to their exact lecture decks by filename/timestamps before extracting.
+4. **Image-based or low-OCR slide PDFs:** Split each deck into `<=10`-page chunks inside `_assets/chunks/<deck_slug>/`:
    ```bash
    .agents/skills/chapter-notes/scripts/pdf_helper split "<slide_pdf>" "_assets/chunks/<deck_slug>" --chunk-size 10
    ```
-4. **Text-searchable curriculum/textbook PDFs:** Use `pdf_helper search` and `pdf_helper info` (TOC) to find the exact chapter page range, then run `extract-text --range <start>-<end>` (plus `read_file` on figure/chart pages).
+5. **Curriculum/textbook PDFs:** Look up the reading page range in [schweser-toc.md](./references/schweser-toc.md) (or run `pdf_helper toc "<pdf>"`). Run `extract-text --range <start>-<end>` for text-searchable ranges, or `split` + visual `read_file` for image-scanned ranges.
 
 ---
 
 ## Step 2: Parallel Multi-Lecture Extraction (Map Phase)
-When a chapter spans **multiple lecture PDFs** (or >25 total slides):
-1. Use `run_workflow` (or parallel `research` subagents) to extract structured notes from every lecture's chunks concurrently.
-2. Each extractor agent reads its assigned chunks visually via `read_file` and returns:
-   - Lecture topic sequence & section headings
-   - Core definitions, formulas, and mechanisms
+When a chapter spans **multiple lecture PDFs** (or `>25` total slides):
+1. Define a read-only extractor subagent via `define_subagent` (or orchestrate with `run_workflow`) to extract structured notes from every lecture's chunks concurrently.
+2. Each extractor reads its assigned chunks visually via `read_file` and returns:
+   - Lecture topic sequence, slide numbers, & section headings
+   - Core definitions, formulas, classifications, and mechanisms
    - Concrete numerical examples (marking partial/continued examples explicitly)
-   - Unambiguous teacher signals (`SKIP`, `IMP`, deferred topics)
+   - Unambiguous teacher signals (`SKIP`, deferred pointers, high-emphasis markers)
    - Questions/diagrams where spoken transcript context is missing
 
 ---
 
-## Step 3: Deduplicate & Merge Into One Chapter Spine (Reduce Phase)
+## Step 3: Deduplicate & Merge Into Two Clean Layers (Reduce Phase)
 Before writing any Markdown:
-1. Build **one unified chapter outline anchored strictly to the lecture's taught sequence** for that chapter. Map matching Schweser details only onto taught sections; place any untaught Schweser-only material in `03_Concepts/` or a bottom `## Supplementary Curriculum Notes` block (never mid-chapter, and never expand `SKIP`-marked topics mid-flow).
-2. **Eliminate continuation overlap:** Merge lecture-start recaps, repeated definitions, and split examples that began in Lecture `k` and finished in Lecture `k+1` into a single cohesive section.
-3. **Filter fragmented handwriting:** Ignore out-of-context scribbles unless a transcript clarifies them; illustrate the concept with a clean, self-contained example grounded in the slide + reference material.
-4. **Synthesize un-annotated slides:** Cover printed reading/summary slides cleanly so nothing in the chapter is missed.
-5. **Cross-lecture overlap & incremental continuation:** Whenever a lecture continues an existing chapter or closes a prior chapter before starting a new one, inspect all affected Master Note(s), Cheat Sheet(s), diagrams, and `03_Concepts/` files. Verify every overlapping slide against the actual prose/tables inside the prior Master Note (do NOT assume an earlier lecture covered it completely); backfill any missing formulas, definitions, or examples in place while deduplicating true repeats.
+1. **Enforce Two-Layer Separation:**
+   - **`02_Subjects/` (Master Chapter Note + Cheat Sheet):** Anchor strictly to the lecture's taught sequence for that chapter (`100%` of taught slides, definitions, examples, and teacher directives) + clean `[[wikilinks]]`. Keep untaught Schweser/textbook details, extra calculator drills, and out-of-chapter topics out of Master Notes and Cheat Sheets.
+   - **`03_Concepts/` (Deep Concept Guides):** Map Schweser/curriculum depth, edge cases, financial-calculator workflows, terminology updates (e.g., newer slide terms vs. older curriculum editions), and deduplicated module quizzes cleanly here.
+2. **Eliminate Continuation Overlap:** Merge lecture-start recaps, repeated definitions, and split examples that began in Lecture `k` and finished in Lecture `k+1` into one cohesive section.
+3. **Cross-Lecture Overlap & Incremental Continuation:** Whenever a lecture continues an existing chapter or closes a prior chapter before starting a new one, inspect all affected Master Note(s), Cheat Sheet(s), diagrams, and `03_Concepts/` files. Verify every overlapping slide against the actual prose/tables inside the prior Master Note (do NOT assume an earlier lecture covered it completely); backfill missing items in place while deduplicating repeats.
+4. **Filter Ambiguous Handwriting & Cover Un-Annotated Slides:** Ignore fragmented out-of-context scribbles unless a transcript clarifies them; integrate trailing un-annotated printed slides cleanly.
 
 ---
 
 ## Step 4: Generate Visual Assets & Obsidian Chapter Pack
 Follow [visual-patterns.md](./references/visual-patterns.md) and [note-templates.md](./references/note-templates.md):
-1. **Create large-print `.svg` vector visuals** under `_assets/diagrams/<chapter_slug>/` with explicit `width="760" height="<H>"` and `viewBox="0 0 760 <H>"` (`>=14px` minimum labels, `15–16px` body text, `18–20px` titles, single-focus stacked panels preferred). Embed with `![[_assets/diagrams/<chapter_slug>/<file>.svg|760]]`.
-2. **Enforce Anti-Textbook Formatting Without Losing Facts:** Max `3` consecutive bullets, `0` nested explanation bullets, `<=15` words per bullet, `<=5` rows per table. Never drop a slide fact or hide core definitions inside collapsed toggles just to save words; reserve `> [!example]-` collapsibles for multi-step worked schedules.
-3. **Preserve 100% of Taught Slide Content First:** Every printed bullet, definition, accounting classification (e.g., liabilities on balance sheet), use of funds, example, and teacher signal (`SKIP`, `IMP`) must be explicitly visible in the Master Chapter Note itself alongside `03_Concepts/` deep links.
-4. Write:
+1. **Create large-print `.svg` vector visuals** under `_assets/diagrams/<chapter_slug>/` with explicit `width="760" height="<H>"` and `viewBox="0 0 760 <H>"` (`>=14px` minimum labels, `15–16px` body text, `18–20px` titles, stacked panels preferred). Embed with `![[_assets/diagrams/<chapter_slug>/<file>.svg|760]]`.
+2. **Enforce Anti-Textbook Formatting Without Losing Facts:** Max `3` consecutive bullets, `0` nested explanation bullets, `<=15` words per bullet, `<=5` data rows per table (`<=8w` target, `<=15w` hard cap), zero `;` multi-fact cramming, heading-only bold. Keep core slide definitions and `SKIP` notices **visible** in the main note; reserve `> [!example]-` for multi-step calculations.
+3. Write:
    - **Master Chapter Note:** `02_Subjects/<Subject>/<CODE>-<Chapter-Title>.md`
-   - **1-Page Chapter Cheat Sheet:** `02_Subjects/<Subject>/<CODE>-<Chapter-Title>-Cheat-Sheet.md`
-   - **Deep Concept Guides:** `03_Concepts/<Concept>.md` (Schweser/curriculum-backed, structured with scannable tables and collapsible `> [!example]-` blocks).
-   - **Update Roadmap:** Link the chapter pack in `01_MOC/CFA-Level-1-Roadmap.md`.
+   - **1-Page Chapter Cheat Sheet:** `02_Subjects/<Subject>/<CODE>-Cheat-Sheet.md`
+   - **Deep Concept Guides:** `03_Concepts/<Concept>.md` (curriculum/Schweser-backed, deduplicated quizzes, calculator workflows)
+   - **Update Roadmap:** Link the chapter pack in `01_MOC/CFA-Level-1-Roadmap.md` (`los_verified: false` unless official syllabus PDFs are present in `00_Inbox/`).
 
 ---
 
-## Step 4.5: Independent Coverage Auditor Gate
-1. Spawn a separate subagent (`invoke_subagent` with `research` or `self`) passing:
-   - The **cumulative cross-lecture slide inventory (`Lecture 1` through `Lecture k`)** plus textbook/Schweser topic checklist.
-   - Paths to **all affected Master Chapter Notes** (prior bridged chapter + current chapter), Cheat Sheets, and `03_Concepts/` guides.
-2. Require the auditor to output a **Slide-Bullet-by-Bullet Coverage & Scope Matrix (`L1..Lk`)** failing BOTH:
-   - **Missing / Buried Slide Content:** Any individual slide bullet, definition, balance-sheet/use-of-funds rule, numerical example, or `SKIP`-slide definition omitted, hidden in a collapsed toggle, or offloaded solely to a `[[wikilink]]` / SVG.
-   - **Intrusive Mid-Chapter Detours:** Any untaught Schweser/other-reading section or `SKIP`-marked deep dive injected into the middle of the lecture sequence instead of `03_Concepts/` or bottom supplementary notes.
-3. Resolve every flagged gap before moving to Step 5.
+## Step 4.5: Two-Sided Coverage Auditor Gate (Max `2` Retry Loops)
+1. Spawn an independent Coverage Auditor subagent (`define_subagent` + `invoke_subagent`) passing:
+   - The **cumulative cross-lecture slide inventory (`Lecture 1..Lk`)** plus curriculum/Schweser checklist.
+   - Paths to **all affected `02_Subjects/` Master Notes, Cheat Sheets, and `03_Concepts/` guides**.
+2. Require a **Slide-Bullet-by-Bullet Coverage & Separation Matrix (`L1..Lk`)** failing BOTH:
+   - **Missing / Buried Slide Content:** Any slide bullet, definition, rule, numerical example, or `SKIP`-slide definition omitted, collapsed, or offloaded solely to a `[[wikilink]]` / SVG.
+   - **Two-Layer Bleed-In:** Any untaught Schweser/textbook section, extra calculator drill, or `SKIP`-expanded deep dive injected into `02_Subjects/` instead of `03_Concepts/`.
+3. Resolve all flagged gaps and re-audit (capped at `2` fix-and-verify loops).
 
 ---
 
-## Step 5: Visual PNG Render Check & Cleanup
-1. Run `render_svg --width 760` on every generated `.svg` under `_assets/diagrams/<chapter_slug>/` to render PNGs inside `_assets/previews/`.
-2. Inspect **every rendered PNG** with `read_file` to verify crisp readable text, zero overlapping labels, zero clipped text, and clean margins. Fix coordinates and re-render until visually verified, then delete `_assets/previews/` and `_assets/chunks/`.
-3. Validate YAML frontmatter, balanced fences, math delimiters, and `[[wikilinks]]`.
+## Step 5: Deterministic Lint, PNG Render Check & Obsidian Reload (Max `2` Retry Loops)
+1. Run `.agents/scripts/vault_lint.py` — fix all errors (`0` errors required: YAML, fences, math `$`, `;`, heading-only bold, table/bullet limits, wikilinks, SVG XML/bounds/orphans).
+2. Batch-render every `.svg` under `_assets/diagrams/<chapter_slug>/` via standalone command (`BypassSandbox: true`):
+   ```bash
+   .agents/skills/chapter-notes/scripts/render_svg --out-dir _assets/previews _assets/diagrams/<chapter_slug>/*.svg --width 760
+   ```
+3. Inspect **every rendered PNG** via `read_file` to verify crisp readable text, zero overlapping labels, zero clipped borders, and clean spacing. Fix coordinates and re-render until clean (max `2` fix loops).
+4. Delete `_assets/previews/` and `_assets/chunks/`. Move finished chapter slide PDFs from `00_Inbox/slides/` to `_assets/processed_slides/<chapter_slug>/` (never delete them if future cross-lecture continuation is possible).
+5. Re-run `.agents/scripts/vault_lint.py` (`0` errors) and reload Obsidian (`open "obsidian://open?vault=cfa-level1-vault"`, standalone `BypassSandbox: true`).

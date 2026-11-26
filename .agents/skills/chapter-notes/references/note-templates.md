@@ -2,19 +2,20 @@
 
 ---
 
-## Template A: Master Chapter Visual Note (`<CODE>-<Chapter-Title>.md`)
+## Template A: Master Chapter Visual Note (`02_Subjects/<Subject>/<CODE>-<Chapter-Title>.md`)
+*(Strictly Lecture PDF content + clean `[[wikilinks]]`; keep untaught textbook/calculator bloat in `03_Concepts/`.)*
 
 ````markdown
 ---
 topic: <Chapter Title>
 subject: <Subject Name>
-chapter: <Chapter Number / Code>
+chapter: <Chapter / Lecture Coverage>
 sources:
   - <Slide PDF 1>
   - <Slide PDF 2>
-  - <Schweser / Curriculum Reading>
-status: complete
-los_verified: true
+status: in-progress | complete
+los_verified: false
+curriculum_ref: <Optional Textbook / Edition & Readings>
 tags:
   - study-note
   - <subject-slug>
@@ -22,9 +23,9 @@ tags:
 
 # <CODE>: <Chapter Title>
 
-> [!info]- Source & Exam Context (`los_verified: true`)
-> - Covered: Merged lectures + reference reading (`LOS ...`).
-> - Exam Context / Video Link (if present in slides).
+> [!info] Source & Exam Context
+> - Covered: Lecture slides covered (`Slides 1–N`).
+> - Exam Context / Reference Link (if present in slides).
 
 ![[_assets/diagrams/<chapter_slug>/overview.svg|760]]
 
@@ -37,27 +38,31 @@ tags:
 | Concept | Rule (<= 8 words) | Exam Key (<= 8 words) |
 | :--- | :--- | :--- |
 
-> [!example]- Worked Example (`<Reference>`)
+> [!example]- Worked Example (`<Slide Ref>`)
 > Compact table or short 1-line steps.
+
+Deep guide: [[<Concept-Name>]]
 
 ---
 
-## Next Steps & Links
-- 1-Page Revision Sheet: [[<CODE>-<Chapter-Title>-Cheat-Sheet]]
-- Roadmap: [[CFA-Level-1-Roadmap]]
+## Supplementary Curriculum Guides & Next Steps
+- 1-Page Revision Sheet: [[<CODE>-Cheat-Sheet]] · Roadmap: [[CFA-Level-1-Roadmap]]
+- Extra Curriculum Deep Guides *(not covered in lecture slides)*: [[<Extra-Concept>]]
 ````
 
 ---
 
-## Template B: 1-Page Chapter Cheat Sheet (`<CODE>-<Chapter-Title>-Cheat-Sheet.md`)
+## Template B: 1-Page Chapter Cheat Sheet (`02_Subjects/<Subject>/<CODE>-Cheat-Sheet.md`)
+*(Strictly aligned to that chapter's taught lecture material + links to `03_Concepts/`.)*
 
 ````markdown
 ---
 topic: <Chapter Title> Cheat Sheet
 subject: <Subject Name>
-chapter: <Chapter Number / Code>
+chapter: <Chapter / Lecture Coverage>
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: <Optional Textbook / Edition & Readings>
 tags:
   - cheat-sheet
   - <subject-slug>
@@ -99,23 +104,27 @@ tags:
 ---
 
 ## Links
-- Full Guide: [[<CODE>-<Chapter-Title>]] · Roadmap: [[CFA-Level-1-Roadmap]]
+- Full Guide: [[<CODE>-<Chapter-Title>]] · Deep Guides: [[<Concept-Name>]] · Roadmap: [[CFA-Level-1-Roadmap]]
 ````
 
 ---
 
 ## Template C: Deep Concept Study Guide (`03_Concepts/<Concept-Name>.md`)
+*(Holds deeper Schweser/curriculum explanations, extra edge cases, financial-calculator workflows, and deduplicated curriculum quizzes.)*
 
 ````markdown
 ---
 topic: <Concept Name>
 subject: <Primary Subject>
 status: active
-los_verified: true
+los_verified: false
+curriculum_ref: <Textbook / Edition, Reading & Pages>
 sources:
-  - <Schweser Book & Reading/Pages>
+  - <Curriculum Reading & Pages>
+  - <Matching Lecture Slides (if taught)>
 tags:
   - concept
+  - <subject-slug>
 ---
 
 # <Concept Name>
@@ -127,17 +136,17 @@ tags:
 
 ---
 
-## 1. Mechanics & Core Table (`LOS ...`)
+## 1. Mechanics & Core Table (`<Curriculum Ref>`)
 
 | Term / Rule | How It Works (<= 8 words) | Exam Key (<= 8 words) |
 | :--- | :--- | :--- |
 
 ---
 
-## 2. Worked Examples (Click to Expand)
+## 2. Worked Examples & Calculator Workflows
 
 > [!example]- Example 1: <Standard Scenario>
-> Clean steps / BA II Plus table.
+> Clean steps / calculator keystrokes.
 
 ---
 
@@ -152,5 +161,5 @@ tags:
 > > Correct Answer: X — <1-line explanation>.
 
 ## Appears In
-- [[<Chapter-Note>]] · [[CFA-Level-1-Roadmap]]
+- [[<CODE>-<Chapter-Title>]] · [[<CODE>-Cheat-Sheet]] · [[CFA-Level-1-Roadmap]]
 ````
