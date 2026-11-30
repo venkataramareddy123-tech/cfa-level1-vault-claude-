@@ -5,8 +5,7 @@ _assets/chunks/
 _assets/previews/
 _assets/processed_slides/
 
-# Volatile Obsidian pane/cursor state
-.obsidian/workspace.json
+# Obsidian cache & mobile workspace state (desktop workspace.json is tracked for cross-laptop layout)
 .obsidian/workspace-mobile.json
 .obsidian/cache
 
