@@ -6,7 +6,7 @@ los_verified: false
 curriculum_ref: Schweser 2020 R42, R44
 sources:
   - SchweserNotes 2020 Book 4 — Reading 42 (p.241–245, 247–248), Reading 44 (p.274–275, 277)
-  - PW FIN-X Fixed Income Lecture 01 (Slides 24–25)
+  - PW FIN-X Fixed Income Lecture 01 (Slides 24–25) & Lecture 03 (Slides 12–25)
 tags:
   - concept
   - fixed-income
@@ -20,18 +20,20 @@ tags:
 
 ![[_assets/diagrams/fi-01/fi-01-seniority-options.svg|760]]
 
+![[_assets/diagrams/fi-02/fi-02-embedded-options.svg|760]]
+
 ---
 
-## 1. Option Matrix (`LOS 42.f`)
+## 1. Option Matrix (`LOS 42.f` & `L3 S12–25`)
 
 $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}_{\text{Call}} \qquad\qquad \text{Value}_{\text{Putable}} = \text{Value}_{\text{Straight}} + \text{Value}_{\text{Put}}$$
 
 | Feature | Callable | Putable | Convertible |
 | :--- | :--- | :--- | :--- |
-| Holder | Issuer | Bondholder | Bondholder |
-| Trigger | Rates fall (`call 1020 Yr 7`) | Rates rise (`put 980 Yr 6`) | Stock price rises $\uparrow$ |
+| Holder | Issuer (`refinance R ↓`) | Bondholder (`reinvest R ↑`) | Bondholder (`equity upside`) |
+| Trigger | Rates fall (`call 1020`) | Rates rise (`put 980 floor`) | Stock price rises $\uparrow$ |
 | Price & Yield | Lower price · Higher yield | Higher price · Lower yield | Higher price · Lower yield |
-| Notes | Reinvestment risk | Same `3` exercise styles | `5–10y` (straight floor) |
+| Notes | Reinvestment risk + cap | `3` exercise styles + floor | `5–10y` (straight bond floor) |
 
 ---
 
@@ -39,9 +41,9 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 
 | Call / Exercise Term | Rule / Exam Key |
 | :--- | :--- |
-| Call Protection (Lockout) | Initial years when issuer cannot call |
-| Call Premium & Par Call | Call price drops toward `100` over time |
-| Price Ceiling | Currently callable bond caps at call price |
+| Call Protection (Lockout) | Initial years when issuer cannot call (`5y` cushion) |
+| Call Premium & Par Call | Call price drops (`102% → 101% → 100%`) |
+| Price Ceiling vs. Floor | Call caps price · Put floors price |
 | Exercise Styles *(also Putable)* | American (anytime), European (1 date), Bermuda |
 
 | Advanced / Hybrid Term | Rule / Exam Key |
@@ -49,7 +51,10 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 | Make-Whole Call | PV of remaining coupons + par (no cap) |
 | Option-Adjusted Yield | Add call value for straight comparison |
 | Yield-to-Worst (YTW) | Lowest of YTM and every yield-to-call |
-| Warrants & CoCos | Equity sweetener / bank auto-conversion |
+| Warrants & CoCos (`L3 S24–25`) | Equity sweetener (`$10/sh`) / bank auto-convert |
+
+> [!info] Call Schedule Date Alignment (`L3 S16` vs. `Schweser 2020 p.242`)
+> Lecture 03 (`S16`) updates the `6%` `20`-year bond schedule (`102%` after `5y`, `101%` after `8y`, `100%` after `10y`) to `2022 / 2027 / 2030 / 2032` from Schweser 2020's `2012 / 2017 / 2020 / 2022` dates.
 
 ---
 
@@ -64,11 +69,13 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 > | Yield-to-First Call | `N = 10`, `FV = 1020`, `CPT I/Y = 2.941%` | `5.882%` |
 > | Yield-to-First Par Call | `N = 16`, `FV = 1000`, `CPT I/Y = 2.843%` | `5.686%` (YTW) |
 
-> [!example]- Example 2: Convertible Ratios & Forced Conversion (`R42, p.244`)
-> `$1,000` par, `$40` conversion price, `$50` stock price:
+> [!example]- Example 2: Convertible Ratios, Forced Conversion & Warrants (`R42 p.244` & `L3 S22–24`)
+> `$1,000` par, `$40` conversion price, `$50` stock price (`L3 S22–24`):
 > - Conversion Ratio: $\$1,000 / \$40 = \mathbf{25\text{ shares}}$.
 > - Conversion Value: $25 \times \$50 = \mathbf{\$1,250}$.
-> - Forced Conversion: Issuer calls below `$1,250` (e.g., `$1,020`) so holders convert to shares.
+> - Forced Conversion: Issuer calls below `$1,250` (`$1,020`) to force share conversion.
+>
+> Attached Warrant (`L3 S24`): Buying shares at `$40` when stock trades at `$50` yields `$10/share` gain before costs.
 
 ---
 
@@ -91,4 +98,4 @@ $$\text{Value}_{\text{Callable}} = \text{Value}_{\text{Straight}} - \text{Value}
 > > Correct Answer: C (`Quiz 44.3 Q3`) — `N = 4`, `PMT = 35.625`, `PV = -1023.47`, `FV = 1010` $\implies$ `CPT I/Y = 3.167% × 2 = 6.334%`.
 
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Credit-Spread]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] · [[FI-01-Cheat-Sheet]] · [[FI-02-Cheat-Sheet]] · [[CFA-Level-1-Roadmap]]

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img" aria-label="Fixed-Income Issuance and Trading Chapter 3 Map">
+  <rect x="0" y="0" width="760" height="510" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+  <text x="380" y="38" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Fixed-Income Issuance &amp; Trading — Chapter 3 Map</text>
+
+  <!-- Top Banner: 6 Classification Bases -->
+  <rect x="20" y="56" width="720" height="86" rx="10" fill="#1a202c" stroke="#8b5cf6" stroke-width="1.4"/>
+  <text x="380" y="82" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Six Global Bond Market Classification Bases (L3 S38)</text>
+  <text x="140" y="108" text-anchor="middle" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">1. Type of Issuer</text>
+  <text x="380" y="108" text-anchor="middle" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">2. Credit Quality</text>
+  <text x="620" y="108" text-anchor="middle" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">3. Original Maturity</text>
+  <text x="140" y="130" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">4. Currency</text>
+  <text x="380" y="130" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">5. Issuer's Geography</text>
+  <text x="620" y="130" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">6. ESG Features</text>
+
+  <!-- Pillar 1: Type of Issuer -->
+  <rect x="20" y="158" width="720" height="102" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="158" width="196" height="102" rx="10" fill="#1e3a5f"/>
+  <rect x="196" y="158" width="20" height="102" fill="#1e3a5f"/>
+  <text x="118" y="204" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Type of</text>
+  <text x="118" y="226" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Issuer</text>
+  <text x="234" y="194" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Sovereign (National Govt)</text>
+  <text x="488" y="194" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Non-Sovereign (Local Govt)</text>
+  <text x="234" y="234" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Corporations (Debt Issues)</text>
+  <text x="488" y="234" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• SPEs (ABS / MBS Pools)</text>
+
+  <!-- Pillar 2: Credit Quality & Fallen Angels -->
+  <rect x="20" y="276" width="720" height="102" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="20" y="276" width="196" height="102" rx="10" fill="#144336"/>
+  <rect x="196" y="276" width="20" height="102" fill="#144336"/>
+  <text x="118" y="322" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Credit</text>
+  <text x="118" y="344" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Quality</text>
+  <text x="234" y="312" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• IG: AAA–BBB- / Aaa–Baa3</text>
+  <text x="488" y="312" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• HY: BB+ / Ba1 or Below</text>
+  <text x="234" y="352" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Fallen Angels (IG → HY)</text>
+  <text x="488" y="352" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Secured Debt for HY Risk</text>
+
+  <!-- Pillar 3: Original Maturity -->
+  <rect x="20" y="394" width="720" height="96" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="20" y="394" width="196" height="96" rx="10" fill="#4a3210"/>
+  <rect x="196" y="394" width="20" height="96" fill="#4a3210"/>
+  <text x="118" y="438" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Original</text>
+  <text x="118" y="460" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Maturity</text>
+  <text x="234" y="428" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Short-Term: &lt; 1 Year</text>
+  <text x="488" y="428" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Intermediate: 1–10 Years</text>
+  <text x="234" y="466" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Long-Term: &gt; 10 Years</text>
+  <text x="488" y="466" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">• Next (L4): Primary/Secondary</text>
+</svg>

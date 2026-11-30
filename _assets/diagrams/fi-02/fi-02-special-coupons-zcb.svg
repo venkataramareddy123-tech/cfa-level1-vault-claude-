@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="580" viewBox="0 0 760 580" role="img" aria-label="PIK, Green, Index-Linked, Zero-Coupon, and Deferred Coupon Bonds">
+  <rect x="0" y="0" width="760" height="580" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+
+  <!-- Panel 1: PIK, Green & Deferred -->
+  <rect x="20" y="20" width="720" height="170" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.4"/>
+  <rect x="20" y="20" width="720" height="38" rx="10" fill="#1e3a5f"/>
+  <rect x="20" y="44" width="720" height="14" fill="#1e3a5f"/>
+  <text x="380" y="45" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. PIK, Green &amp; Deferred Coupon Bonds (L3 S3–5, S11)</text>
+
+  <rect x="36" y="72" width="218" height="102" rx="8" fill="#141820" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="145" y="96" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">PIK Bond (10%)</text>
+  <text x="145" y="122" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">$1,000 + $100 Debt</text>
+  <text x="145" y="148" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">New Prin = $1,100</text>
+
+  <rect x="271" y="72" width="218" height="102" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.2"/>
+  <text x="380" y="96" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Green Bond</text>
+  <text x="380" y="122" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">Eco / CO2 Projects</text>
+  <text x="380" y="148" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Miss Target → Rate ↑</text>
+
+  <rect x="506" y="72" width="218" height="102" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="615" y="96" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Deferred Coupon</text>
+  <text x="615" y="122" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">Yrs 1–3: $0 (Build)</text>
+  <text x="615" y="148" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Yrs 4–10: Plant Pays</text>
+
+  <!-- Panel 2: Index-Linked Structures -->
+  <rect x="20" y="206" width="720" height="186" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.4"/>
+  <rect x="20" y="206" width="720" height="38" rx="10" fill="#144336"/>
+  <rect x="20" y="230" width="720" height="14" fill="#144336"/>
+  <text x="380" y="231" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Index-Linked Bonds: 5% Coupon, $1,000 Par (L3 S6–8)</text>
+
+  <rect x="38" y="258" width="332" height="118" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="204" y="284" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Interest-Indexed Bond</text>
+  <text x="54" y="312" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Coupon rate rises: 5% → 5.5% ($55)</text>
+  <text x="54" y="336" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Principal stays fixed at $1,000</text>
+  <text x="54" y="360" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">• Principal is NOT protected</text>
+
+  <rect x="390" y="258" width="332" height="118" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.2"/>
+  <text x="556" y="284" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Capital-Indexed (US TIPS)</text>
+  <text x="406" y="312" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Coupon rate stays fixed at 5%</text>
+  <text x="406" y="336" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Par scales: $1,000 → $1,050 ($52.50)</text>
+  <text x="406" y="360" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">• Deflation floor: MIN $1,000 at end</text>
+
+  <!-- Panel 3: Zero-Coupon Bond -->
+  <rect x="20" y="408" width="720" height="152" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.4"/>
+  <rect x="20" y="408" width="720" height="38" rx="10" fill="#4a3210"/>
+  <rect x="20" y="432" width="720" height="14" fill="#4a3210"/>
+  <text x="380" y="433" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Zero-Coupon Bond: Pure Discount &amp; Reinvestment Advantage (L3 S9–10)</text>
+
+  <rect x="40" y="462" width="160" height="80" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="120" y="492" text-anchor="middle" fill="#9ca3af" font-family="system-ui, -apple-system, sans-serif" font-size="14">Purchase Price</text>
+  <text x="120" y="522" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">$800</text>
+
+  <line x1="214" y1="502" x2="546" y2="502" stroke="#fcd34d" stroke-width="2.5"/>
+  <polygon points="546,496 558,502 546,508" fill="#fcd34d"/>
+  <text x="382" y="486" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">$0 Interim Coupons</text>
+  <text x="382" y="528" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14">Zero Reinvestment Risk · Target Date Fit</text>
+
+  <rect x="562" y="462" width="160" height="80" rx="8" fill="#144336" stroke="#10b981" stroke-width="1.2"/>
+  <text x="642" y="492" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="14">Maturity Par</text>
+  <text x="642" y="522" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">$1,000 (+$200)</text>
+</svg>

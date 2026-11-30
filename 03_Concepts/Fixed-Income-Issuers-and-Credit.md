@@ -6,7 +6,7 @@ los_verified: false
 curriculum_ref: Schweser 2020 R43, R46, R47
 sources:
   - SchweserNotes 2020 Book 4 — Reading 43 (pp.249–258, 260–263), Reading 46 (pp.316–317), Reading 47 (pp.337–349)
-  - PW FIN-X Fixed Income Lecture 01 & Lecture 02
+  - PW FIN-X Fixed Income Lecture 01, Lecture 02 & Lecture 03 (Slides 38–43)
 tags:
   - concept
   - fixed-income
@@ -17,11 +17,13 @@ tags:
 # Fixed-Income Issuers, Markets & Credit Risk
 
 > [!abstract] Core Idea
-> Fixed-income issuers range from tax-backed sovereigns to structured corporate vehicles. Issuance mechanism, maturity profile, horizon trade-offs, and credit hierarchy drive yields and liquidity.
+> Fixed-income issuers range from tax-backed sovereigns to structured SPEs. Global classifications, rating thresholds, issuance channels, and credit hierarchy drive yields and liquidity.
+
+![[_assets/diagrams/fi-03/fi-03-overview-map.svg|760]]
 
 ---
 
-## 1. Sovereign, Non-Sovereign, Quasi-Gov & Supranational (`LOS 43.e, 43.f`)
+## 1. Market Classification, Issuers & Ratings (`LOS 43.a, 43.e, 43.f, 47.d` & `L3 S38–43`)
 
 | Issuer Category | Repayment & Backing | Credit & Benchmark Role |
 | :--- | :--- | :--- |
@@ -30,6 +32,16 @@ tags:
 | Non-Sovereign (Muni/State) | Local taxes or project fees | Higher yield than sovereign debt |
 | Quasi-Government (GSE) | Implicit or explicit state support | Marginally higher yield than sovereigns |
 | Supranational (Multilateral) | Member nations (`World Bank`, `IMF`) | High credit quality, liquid large issues |
+
+| Rating & Market Dimension (`L3 S38–43`, `R43`, `R47`) | Rule / Threshold | Curriculum & Market Detail |
+| :--- | :--- | :--- |
+| Investment-Grade | S&P/Fitch `AAA–BBB-` · Moody's `Aaa–Baa3` | Lower default risk, wider institutional demand |
+| High-Yield (`Junk / Speculative`) | S&P/Fitch `BB+` or below · Moody's `Ba1` or below | Often backed by collateral (`secured bonds`) |
+| Fallen Angels (`L3 S43`) | Downgraded from IG to High-Yield | Triggered by deteriorating credit quality |
+| Developed vs. Emerging (`R43 p.249`) | Financial corps + govts vs. nonfinancial corps | Emerging markets carry higher yields |
+
+> [!info] Curriculum Era Note: Original Maturity & Classification (`L3 S38, S42` vs. `Schweser 2020 R43`)
+> Lecture 03 (`S38`) includes `ESG Features` among its six market classifications, and (`S42`) classifies original maturity as Short-Term (`< 1y` money market), Intermediate-Term (`1–10y`), and Long-Term (`> 10y`). Schweser 2020 (`R43 p.255`) instead defines corporate maturities as `<= 5y` short, `5–12y` medium, and `> 12y` long (`<= 1y` remains money market).
 
 ---
 
@@ -84,5 +96,13 @@ tags:
 > > [!success]- Answer & Breakdown
 > > Correct Answer: C (`Quiz 43.1 Q6`) — Multilateral institutions operating across borders (World Bank, IMF) issue supranational bonds.
 
+> [!question]- Q3: Which issuer type is the largest by total bond value outstanding in emerging markets?
+> - A. Financial corporations
+> - B. Nonfinancial corporations
+> - C. Sovereign governments
+>
+> > [!success]- Answer & Breakdown
+> > Correct Answer: B (`R43 p.249`) — Financial corporations and governments lead developed markets, whereas nonfinancial corporations lead emerging markets.
+
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[FI-02-Cheat-Sheet]] · [[Amortizing-and-Sinking-Fund-Bonds]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-03-Issuance-and-Trading]] · [[FI-01-Cheat-Sheet]] · [[FI-03-Cheat-Sheet]] · [[Credit-Spread]] · [[CFA-Level-1-Roadmap]]

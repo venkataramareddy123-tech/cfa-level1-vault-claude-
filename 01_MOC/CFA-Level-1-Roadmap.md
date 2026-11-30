@@ -33,7 +33,7 @@ tags:
 | # | Subject | Folder | Chapter Notes | Cheat Sheets |
 | :--- | :--- | :--- | :--- | :--- |
 | 06 | Equity Investments | `02_Subjects/06_Equity_Investments/` | Not started | Not started |
-| 07 | Fixed Income | `02_Subjects/07_Fixed_Income/` | [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] | [[FI-01-Cheat-Sheet]] · [[FI-02-Cheat-Sheet]] |
+| 07 | Fixed Income | `02_Subjects/07_Fixed_Income/` | [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] · [[FI-03-Issuance-and-Trading]] | [[FI-01-Cheat-Sheet]] · [[FI-02-Cheat-Sheet]] · [[FI-03-Cheat-Sheet]] |
 | 08 | Derivatives | `02_Subjects/08_Derivatives/` | Not started | Not started |
 | 09 | Alternative Investments | `02_Subjects/09_Alternative_Investments/` | Not started | Not started |
 | 10 | Portfolio Management | `02_Subjects/10_Portfolio_Management/` | Not started | Not started |

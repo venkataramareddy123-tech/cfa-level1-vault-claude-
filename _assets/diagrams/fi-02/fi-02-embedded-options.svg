@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-label="Embedded Options, Callable, Putable, Convertibles, Warrants and CoCos">
+  <rect x="0" y="0" width="760" height="590" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+
+  <!-- Panel 1: Callable vs Straight vs Putable -->
+  <rect x="20" y="20" width="720" height="202" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.4"/>
+  <rect x="20" y="20" width="720" height="38" rx="10" fill="#1e3a5f"/>
+  <rect x="20" y="42" width="720" height="16" fill="#1e3a5f"/>
+  <text x="380" y="45" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Callable vs. Straight vs. Putable Bonds (L3 S12–S20)</text>
+
+  <rect x="36" y="72" width="220" height="134" rx="8" fill="#141820" stroke="#f87171" stroke-width="1.3"/>
+  <text x="146" y="96" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Callable (Issuer)</text>
+  <text x="146" y="122" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">Price $950 · Yield 8%</text>
+  <text x="146" y="146" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Call Price Cap: $1,020</text>
+  <text x="146" y="170" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Called when R ↓ (6% → 4%)</text>
+  <text x="146" y="192" text-anchor="middle" fill="#9ca3af" font-family="system-ui, -apple-system, sans-serif" font-size="14">5y Lockout (2022–2027)</text>
+
+  <rect x="270" y="72" width="220" height="134" rx="8" fill="#141820" stroke="#3b82f6" stroke-width="1.3"/>
+  <text x="380" y="96" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Straight (Baseline)</text>
+  <text x="380" y="122" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">Price $1,000 · Yield 7%</text>
+  <text x="380" y="146" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Option-Free Benchmark</text>
+  <text x="380" y="170" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">No early call or put right</text>
+  <text x="380" y="192" text-anchor="middle" fill="#9ca3af" font-family="system-ui, -apple-system, sans-serif" font-size="14">Baseline for option value</text>
+
+  <rect x="504" y="72" width="220" height="134" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.3"/>
+  <text x="614" y="96" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Putable (Bondholder)</text>
+  <text x="614" y="122" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">Price $1,050 · Yield 6%</text>
+  <text x="614" y="146" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Put Price Floor: $980</text>
+  <text x="614" y="170" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Put when R ↑ (8% → 12%)</text>
+  <text x="614" y="192" text-anchor="middle" fill="#9ca3af" font-family="system-ui, -apple-system, sans-serif" font-size="14">Val = Straight + Put ($50)</text>
+
+  <!-- Panel 2: Convertible Bond Math -->
+  <rect x="20" y="238" width="720" height="162" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.4"/>
+  <rect x="20" y="238" width="720" height="38" rx="10" fill="#144336"/>
+  <rect x="20" y="260" width="720" height="16" fill="#144336"/>
+  <text x="380" y="263" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Convertible Bond Mechanics: $1,000 Par → Equity (L3 S21–S23)</text>
+
+  <rect x="38" y="292" width="194" height="90" rx="8" fill="#141820" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="135" y="318" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Inputs</text>
+  <text x="135" y="344" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">Par $1,000 · Conv $40</text>
+  <text x="135" y="366" text-anchor="middle" fill="#d1d5db" font-family="system-ui, -apple-system, sans-serif" font-size="14">Share Price = $50</text>
+
+  <text x="252" y="342" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">→</text>
+
+  <rect x="272" y="292" width="212" height="90" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.2"/>
+  <text x="378" y="318" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Conversion Ratio</text>
+  <text x="378" y="344" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">$1,000 / $40</text>
+  <text x="378" y="366" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">= 25 Shares / Bond</text>
+
+  <text x="504" y="342" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">→</text>
+
+  <rect x="524" y="292" width="198" height="90" rx="8" fill="#144336" stroke="#10b981" stroke-width="1.2"/>
+  <text x="623" y="318" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Conversion Value</text>
+  <text x="623" y="344" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="14">25 Shares × $50</text>
+  <text x="623" y="366" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">= $1,250 Equity</text>
+
+  <!-- Panel 3: Warrants & CoCos -->
+  <rect x="20" y="416" width="720" height="154" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.4"/>
+  <rect x="20" y="416" width="720" height="38" rx="10" fill="#4a3210"/>
+  <rect x="20" y="438" width="720" height="16" fill="#4a3210"/>
+  <text x="380" y="441" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Warrants vs. Contingent Convertible Bonds (CoCos) (L3 S24–S25)</text>
+
+  <rect x="38" y="468" width="332" height="86" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="204" y="492" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Warrants (Attached to Bonds)</text>
+  <text x="54" y="516" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Right to buy shares at $40 vs. $50 market</text>
+  <text x="54" y="538" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="14">• $10/sh gain (exercise only if profitable)</text>
+
+  <rect x="390" y="468" width="332" height="86" rx="8" fill="#141820" stroke="#f87171" stroke-width="1.2"/>
+  <text x="556" y="492" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">CoCos (Bank Capital Trigger)</text>
+  <text x="406" y="516" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Auto-converts debt → common shares</text>
+  <text x="406" y="538" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="14">• Triggered when bank equity falls &lt; limit</text>
+</svg>

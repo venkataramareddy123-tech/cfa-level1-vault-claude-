@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="584" viewBox="0 0 760 584" role="img" aria-label="Bond Market Geography, Form, Sukuk and Taxation">
+  <rect x="0" y="0" width="760" height="584" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+
+  <!-- Panel 1: Geography -->
+  <rect x="20" y="20" width="720" height="202" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.4"/>
+  <rect x="20" y="20" width="720" height="38" rx="10" fill="#1e3a5f"/>
+  <rect x="20" y="42" width="720" height="16" fill="#1e3a5f"/>
+  <text x="380" y="45" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Domestic vs. International Bond Markets (L3 S26–S32)</text>
+
+  <rect x="38" y="70" width="684" height="32" rx="6" fill="#141820" stroke="#2c3344" stroke-width="1"/>
+  <text x="54" y="91" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Domestic</text>
+  <text x="174" y="91" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Same country issuer &amp; market · Indian firm issues INR in India</text>
+
+  <rect x="38" y="108" width="684" height="32" rx="6" fill="#141820" stroke="#2c3344" stroke-width="1"/>
+  <text x="54" y="129" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Foreign</text>
+  <text x="174" y="129" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Foreign issuer in host market · UK firm issues USD in US</text>
+
+  <rect x="38" y="146" width="684" height="32" rx="6" fill="#141820" stroke="#2c3344" stroke-width="1"/>
+  <text x="54" y="167" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Eurobond</text>
+  <text x="174" y="167" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Outside currency home · Chinese Euroyen in UK · Less reg</text>
+
+  <rect x="38" y="184" width="684" height="30" rx="6" fill="#141820" stroke="#2c3344" stroke-width="1"/>
+  <text x="54" y="204" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700">Global</text>
+  <text x="174" y="204" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Trades in ≥1 domestic market + Eurobond market (multi-market)</text>
+
+  <!-- Panel 2: Ownership & Sukuk -->
+  <rect x="20" y="236" width="720" height="122" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.4"/>
+  <rect x="20" y="236" width="720" height="38" rx="10" fill="#144336"/>
+  <rect x="20" y="258" width="720" height="16" fill="#144336"/>
+  <text x="380" y="261" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Ownership Records &amp; Sukuk Bonds (L3 S31, S33)</text>
+
+  <rect x="38" y="286" width="332" height="58" rx="8" fill="#141820" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="54" y="310" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Bearer vs. Registered</text>
+  <text x="54" y="332" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Physical holder owns vs. issuer records</text>
+
+  <rect x="390" y="286" width="332" height="58" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.2"/>
+  <text x="406" y="310" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">Sukuk (Sharia-Compliant)</text>
+  <text x="406" y="332" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">No interest · Rent or asset-linked returns</text>
+
+  <!-- Panel 3: Bond Income Taxation -->
+  <rect x="20" y="372" width="720" height="192" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.4"/>
+  <rect x="20" y="372" width="720" height="38" rx="10" fill="#4a3210"/>
+  <rect x="20" y="394" width="720" height="16" fill="#4a3210"/>
+  <text x="380" y="397" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Taxation of Bond Income (L3 S34–S37)</text>
+
+  <rect x="38" y="424" width="332" height="60" rx="8" fill="#141820" stroke="#3b82f6" stroke-width="1.1"/>
+  <text x="54" y="448" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">1. Interest &amp; US Munis</text>
+  <text x="54" y="470" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Coupons taxed · Munis fed/state exempt</text>
+
+  <rect x="390" y="424" width="332" height="60" rx="8" fill="#141820" stroke="#10b981" stroke-width="1.1"/>
+  <text x="406" y="448" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">2. Capital Gains / Losses</text>
+  <text x="406" y="470" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">$950 → $1,000 (+$50) · $900 (-$50)</text>
+
+  <rect x="38" y="492" width="332" height="60" rx="8" fill="#141820" stroke="#f59e0b" stroke-width="1.1"/>
+  <text x="54" y="516" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">3. Original Issue Discount</text>
+  <text x="54" y="538" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">Issue price &lt; par ($900 → $1,000)</text>
+
+  <rect x="390" y="492" width="332" height="60" rx="8" fill="#141820" stroke="#f87171" stroke-width="1.1"/>
+  <text x="406" y="516" fill="#fca5a5" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">4. Premium Bonds</text>
+  <text x="406" y="538" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="14">$1,050 issue ($50 prem) cuts coupon tax</text>
+</svg>

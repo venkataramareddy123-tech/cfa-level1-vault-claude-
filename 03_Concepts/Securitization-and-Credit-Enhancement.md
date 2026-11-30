@@ -6,7 +6,7 @@ los_verified: false
 curriculum_ref: Schweser 2020 R42, R45
 sources:
   - SchweserNotes 2020 Book 4 — Reading 42 (pp.235–237, 246–247), Reading 45 (pp.291–297, 311)
-  - PW FIN-X Fixed Income Lecture 02 (Slides 35–36)
+  - PW FIN-X Fixed Income Lecture 02 (Slides 35–36) & Lecture 03 (Slides 39–40)
 tags:
   - concept
   - fixed-income
@@ -18,9 +18,11 @@ tags:
 > [!abstract] Core Idea
 > Securitized bonds ring-fence assets inside a separate legal entity (SPE) or cover pool, lowering funding costs and boosting asset liquidity while credit enhancements shield senior investors.
 
+![[_assets/diagrams/fi-03/fi-03-spe-securitization.svg|760]]
+
 ---
 
-## 1. Benefits & Key Parties (`LOS 45.a, 45.b`)
+## 1. Benefits & Key Parties (`LOS 45.a, 45.b` & `L3 S39–40`)
 
 | Economic Benefit (`LOS 45.a`) | How Securitization Helps |
 | :--- | :--- |
@@ -30,11 +32,11 @@ tags:
 | More Bank Lending | Frees bank balance-sheet cash to originate new loans |
 | Tailored Risk & Diversity | Matches preferred maturity/risk without loan-servicing overhead |
 
-| Securitization Party (`LOS 45.b`) | Core Role (`Fred Motor Example, p.292`) |
+| Securitization Party (`LOS 45.b`) | Core Role (`Fred Motor` / `L3 S40` Bank Flow) |
 | :--- | :--- |
-| Seller / Depositor | Originates loans and sells pool to the SPE |
-| Issuer / Trust (`SPE` / `SPV`) | Separate entity buying loans and issuing ABS |
-| Servicer | Collects payments, sends notices, handles defaults |
+| Seller / Depositor | Originates loans (`$100`) and sells pool (`$101`) to SPE |
+| Issuer / Trust (`SPE` / `SPV`) | Separate entity buying loans and issuing ABS/MBS (`$103`) |
+| Servicer | Collects EMI payments, sends notices, handles defaults |
 
 ---
 
@@ -64,7 +66,7 @@ tags:
 
 | Tranching Type (`R45, pp.293–294`) | Allocation Rule | Interest & Loss Nuance |
 | :--- | :--- | :--- |
-| Time Tranching (`Slides 35–36`) | Senior gets all principal until repaid | Interest can still pay all tranches |
+| Time Tranching (`L2 Slides 35–36`) | Senior gets all principal until repaid | Interest can still pay all tranches |
 | Credit Tranching (Senior/Sub) | Sub B (`$30M`) absorbs first-loss defaults | Sub A (`$80M`) shields Senior (`$300M`) |
 
 | External Guarantee | How It Works | Critical Exam Risk |
@@ -94,4 +96,4 @@ tags:
 > > Correct Answer: B (`LOS 42.d`) — Cover pool stays on the issuer's balance sheet with dual recourse and mandatory asset replacement.
 
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] · [[FI-02-Cheat-Sheet]] · [[Fixed-Income-Issuers-and-Credit]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] · [[FI-03-Issuance-and-Trading]] · [[FI-02-Cheat-Sheet]] · [[FI-03-Cheat-Sheet]] · [[CFA-Level-1-Roadmap]]

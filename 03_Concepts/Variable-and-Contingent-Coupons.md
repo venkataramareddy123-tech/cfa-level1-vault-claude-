@@ -6,7 +6,7 @@ los_verified: false
 curriculum_ref: Schweser 2020 R42, R43
 sources:
   - SchweserNotes 2020 Book 4 — Reading 42 (pp.240–241, 244–245, 247–248), Reading 43 (pp.255–257, 261)
-  - PW FIN-X Fixed Income Lecture 02 (Slides 37–41)
+  - PW FIN-X Fixed Income Lecture 02 (Slides 37–41) & Lecture 03 (Slides 3–8, 11)
 tags:
   - concept
   - fixed-income
@@ -16,40 +16,42 @@ tags:
 # Variable & Contingent Coupon Structures
 
 > [!abstract] Core Idea
-> Variable and contingent coupons adjust payouts based on market rates, preset step-up calendars, credit metrics, cash liquidity, or inflation indices.
+> Variable and contingent coupons adjust payouts based on market rates, preset step-up calendars, credit or ESG targets, cash liquidity, or inflation indices.
 
 ![[_assets/diagrams/fi-02/fi-02-variable-coupons.svg|760]]
 
+![[_assets/diagrams/fi-02/fi-02-special-coupons-zcb.svg|760]]
+
 ---
 
-## 1. Non-Standard Coupon Taxonomy (`LOS 42.e`)
+## 1. Non-Standard Coupon Taxonomy (`LOS 42.e` & `L3 S3–11`)
 
 | Structure | Trigger / Rule | Exam Nuance |
 | :--- | :--- | :--- |
 | Step-Up Coupon | Preset rising coupon dates | Usually callable on step-up dates |
 | Credit-Linked Coupon | Rating downgrade / leverage jump | Higher coupon increases issuer distress |
-| Payment-in-Kind (PIK) | Pays interest with new bonds | Issued by cash-tight, high-leverage firms |
-| Deferred / Split | `$0` initial grace period | Fits projects ramping future cash flows |
-| Inflation-Linked (TIPS) | Principal or rate scales with CPI | Principal-protected bonds floor at par |
+| Payment-in-Kind (PIK) | Pays interest with added principal | Issued by cash-tight, high-leverage firms |
+| Green / ESG-Linked (`L3 S5`) | Eco projects / `CO2` target link | Modern curriculum splits Green vs. SLB |
+| Deferred / Split (`L3 S11`) | `$0` initial grace period | Fits projects ramping future cash flows |
 
 ---
 
-## 2. Step-Up vs. Credit-Linked & Inflation-Linked Mechanics (`R42 & R43`)
+## 2. Step-Up, Credit-Linked & Inflation-Linked Mechanics (`R42 & R43`)
 
 Step-up bonds combine rising scheduled coupons with an issuer call option on each step-up date: if market yields stay low, the issuer calls and refinances.
 
-Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`Slide 41`) raise coupons when credit worsens — distinct from `R43` Credit-Linked Notes (CLNs).
+Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`L2 S41`) raise coupons when credit worsens — distinct from `R43` Credit-Linked Notes (CLNs).
 
 | Instrument | What Changes on Credit Deterioration | Economic Role |
 | :--- | :--- | :--- |
-| Leveraged Loan (`Slide 41`) | Margin `+50 bps` if `Debt/EBITDA > 3` | Compensates lenders for higher leverage |
+| Leveraged Loan (`L2 S41`) | Margin `+50 bps` if `Debt/EBITDA > 3` | Compensates lenders for higher leverage |
 | Credit-Linked Coupon (`R42`) | Rises on downgrade, falls on upgrade | Can worsen borrower cash distress |
 | Credit-Linked Note (`R43`) | Principal redemption drops on credit event | Acts like note + short CDS |
 
-| Inflation-Indexed Subtype (`R42 p.241`) | What Adjusts With CPI | Example / Feature |
+| Inflation-Indexed Subtype (`R42 p.241` & `L3 S7`) | What Adjusts With CPI | Example / Feature |
 | :--- | :--- | :--- |
-| Capital-Indexed | Principal value scales with CPI | U.S. TIPS (fixed real coupon) |
-| Interest-Indexed | Coupon rate scales with CPI | Principal stays fixed at par |
+| Capital-Indexed | Principal scales with CPI (`MIN` par floor) | U.S. TIPS (`5%` fixed rate on scaled par) |
+| Interest-Indexed | Coupon rate scales (`5% → 5.5%`) | Principal stays fixed (`NOT protected`) |
 | Indexed-Annuity | Fully amortizing payments scale | Periodic payment adjusts for CPI |
 | Indexed-Zero | Final maturity payout scales | Zero interim coupons paid |
 
@@ -60,21 +62,24 @@ Credit-linked coupon bonds (`R42 p.240`) and leveraged loan triggers (`Slide 41`
 | Participation Instrument | Coupon tracks rate or equity index | No principal protection |
 | Leveraged Inverse Floater | $C = K - k \times \text{MRR}$ (`0%` floor) | Leveraged ($k>1$) or deleveraged ($k<1$) |
 
+> [!info] Curriculum Era Note: Green Bonds vs. Sustainability-Linked Bonds
+> Lecture 03 (`S5`) groups eco-project financing and `CO2`-linked coupon step-ups under Green Bonds, whereas modern CFA readings distinguish Green Bonds (use of proceeds) from Sustainability-Linked Bonds (`SLBs` whose coupons step up if ESG KPIs fail).
+
 ---
 
 ## 3. Worked Examples (Click to Expand)
 
-> [!example]- Example 1: Step-Up & Leveraged Loan Triggers (`Slides 40–41`)
+> [!example]- Example 1: Step-Up, PIK & Leveraged Loan Triggers (`L2 S40–41` & `L3 S3–4`)
 > | Instrument | Terms | Behavior |
 > | :--- | :--- | :--- |
-> | Step-Up (`Slide 40`) | `Yr 1–2: 4%`, `Yr 3–4: 5%`, `Yr 5: 6%` | Called if yields stay low |
-> | Leveraged Loan (`Slide 41`) | Starts `MRR + 2.5%` | Jumps to `MRR + 3.0%` (`Debt/EBITDA > 3`) |
+> | Step-Up (`L2 S40`) | `4%` (`Y1–2`), `5%` (`Y3–4`), `6%` (`Y5`) | Called if yields stay low |
+> | Leveraged Loan (`L2 S41`) | Starts `MRR + 2.5%` | Jumps to `MRR + 3.0%` (`Debt/EBITDA > 3`) |
+> | PIK Bond (`L3 S3`) | `$1,000` par at `10%` coupon | Adds `$100` debt $\to \$1,100$ new par |
 
-> [!example]- Example 2: TIPS Capital-Indexed Math (`Schweser R42, p.241`)
-> `$1,000` par TIPS paying `3%` annual (`1.5%` semiannual). Six-month CPI inflation = `1%`:
+> [!example]- Example 2: TIPS vs. Interest-Indexed Math (`R42 p.241` & `L3 S7–8`)
+> Lecture Case (`L3 S7–8`, `5%` base, `5%` inflation): Capital-indexed TIPS scales par `$1,000 → $1,050` (`$52.50` coupon, `MIN $1,000` floor), while Interest-indexed lifts rate to `5.5%` (`$55`, unprotected par).
 >
-> - Adjusted Principal: $\$1,000 \times 1.01 = \$1,010$.
-> - Semiannual Coupon: $\$1,010 \times 1.5\% = \$15.15$ *(protects real purchasing power)*.
+> Schweser Case (`R42 p.241`, `3%` annual / `1.5%` SA, `1%` `6m` CPI): Adjusted par `= $1,000 × 1.01 = $1,010` $\implies$ semiannual coupon `= $1,010 × 1.5% = $15.15`.
 
 ---
 

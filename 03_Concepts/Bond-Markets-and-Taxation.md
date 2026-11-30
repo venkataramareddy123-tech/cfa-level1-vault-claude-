@@ -6,6 +6,7 @@ los_verified: false
 curriculum_ref: Schweser 2020 R42
 sources:
   - SchweserNotes 2020 Book 4 — Reading 42 (pp.234–238, 246–248)
+  - PW FIN-X Fixed Income Lecture 03 (Slides 26–37)
 tags:
   - concept
   - fixed-income
@@ -15,27 +16,29 @@ tags:
 # Bond Markets, Currencies & Taxation
 
 > [!abstract] Core Idea
-> Where a bond is issued, which currency it uses, and how its cash flows arrive determine its regulation, trading market, and tax treatment.
+> Where a bond is issued, which currency it uses, whether ownership is recorded, and how cash flows arrive govern regulation, Sharia compliance, and tax treatment.
+
+![[_assets/diagrams/fi-02/fi-02-global-markets-tax.svg|760]]
 
 ---
 
-## 1. Global Bond Markets & Form (`LOS 42.d`)
+## 1. Global Bond Markets, Ownership & Sukuk (`LOS 42.d` & `L3 S26–33`)
 
 | Type | Issuer & Trading Market | Currency | Key Rule |
 | :--- | :--- | :--- | :--- |
-| Domestic | Home issuer in home market | Home currency | Local regulator governs |
-| Foreign | Foreign issuer in host market | Host currency | Yankee (USD in US) · Panda (Yuan in China) |
-| Eurobond | Outside single-country jurisdiction | Differs from country sold | Less regulation, NOT euro-only |
-| Global | Foreign market + Eurobond market | Any major currency | Broadest multi-market trading |
+| Domestic | Home issuer in home market | Home currency (`INR` in India) | Local regulator governs |
+| Foreign *(Int'l)* | Foreign issuer in host market | Host currency (`UK USD` in US) | Yankee (US) · Panda (China) |
+| Eurobond *(Int'l)* | Outside single-country jurisdiction | Any currency (`Eurodollar`, `Euroyen`) | Less regulation, NOT euro-only |
+| Global *(Int'l)* | `>=1` domestic + Eurobond market | Any major currency | Broadest multi-market trading |
 
-Bearer vs. Registered Form:
+Bearer, Registered, Sukuk & Debenture Notes:
 
-- Bearer Bonds: Physical possession proves ownership (historically used for tax avoidance).
+- Bearer vs. Registered (`L3 S31`): Physical holder owns bearer · issuer records registered owners.
+- Sukuk (`L3 S33`): Sharia-compliant bonds paying rent or asset returns instead of interest.
+- Debenture Trap (`R42 p.236`): Unsecured debt in U.S., but collateral-backed in Great Britain.
 
-- Registered Bonds: Owner is recorded electronically (modern standard, including Eurobonds).
-
-> [!example]- Quick Eurobond Trap (`Schweser R42, p.235`)
-> A bond issued by a Chinese firm, denominated in Japanese yen, and sold outside Japan is a Eurobond (`euroyen` bond) — even though neither Europe nor the euro is involved!
+> [!example]- Quick Eurobond Trap (`Schweser R42 p.235` & `L3 S28–29`)
+> A bond issued by a Chinese firm, denominated in Japanese yen (`JPY`), and sold outside Japan (`e.g., UK`) is a Eurobond (`euroyen` bond) — even though neither Europe nor the euro is involved. Eurobonds can use any currency (`USD`, `JPY`, `NZD`, `INR`) outside that currency's home jurisdiction.
 
 ---
 
@@ -49,14 +52,14 @@ Bearer vs. Registered Form:
 
 ---
 
-## 3. Bond Taxation Rules (`LOS 42.d`)
+## 3. Bond Taxation Rules (`LOS 42.d` & `L3 S34–37`)
 
 | Tax Item | Standard Tax Treatment | Critical Exam Trap |
 | :--- | :--- | :--- |
-| Coupon Interest | Taxed as ordinary income | U.S. munis usually exempt (fed + state) |
-| Pre-Maturity Sale | Capital gain or loss | Long-term holdings get lower tax rates |
+| Coupon Interest | Taxed as ordinary income | U.S. munis exempt (fed + home state) |
+| Pre-Maturity Sale | Capital gain or loss (`$50` / `-$50`) | Long-term holdings get lower tax rates |
 | Original Issue Discount | Accretion taxed yearly as interest | Taxed without cash, basis rises yearly |
-| Premium Bonds | Symmetric amortization (if allowed) | Cuts taxable portion of annual coupons |
+| Premium Bonds | Symmetric amortization (if allowed) | `$50` premium cuts taxable `$100` coupon |
 
 Deep dive on pure-discount pricing: [[Zero-Coupon-Bonds]]
 
@@ -81,4 +84,4 @@ Deep dive on pure-discount pricing: [[Zero-Coupon-Bonds]]
 > > Correct Answer: B (`Quiz 42.1 Q4`) — OID accretion is imputed as annual interest income with matching annual basis step-up.
 
 ## Appears In
-- [[FI-01-Instrument-Features]] · [[FI-01-Cheat-Sheet]] · [[Zero-Coupon-Bonds]] · [[Fixed-Income-Issuers-and-Credit]] · [[CFA-Level-1-Roadmap]]
+- [[FI-01-Instrument-Features]] · [[FI-02-Cash-Flows-and-Types]] · [[FI-03-Issuance-and-Trading]] · [[FI-02-Cheat-Sheet]] · [[FI-03-Cheat-Sheet]] · [[Zero-Coupon-Bonds]] · [[CFA-Level-1-Roadmap]]

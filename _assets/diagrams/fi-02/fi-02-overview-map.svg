@@ -1,37 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-label="Fixed-Income Cash Flows and Types Visual Map">
-  <rect x="0" y="0" width="760" height="440" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
-  <text x="380" y="38" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Fixed-Income Cash Flows &amp; Types — Chapter Map</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="552" viewBox="0 0 760 552" role="img" aria-label="Fixed-Income Cash Flows and Types Complete Chapter Map">
+  <rect x="0" y="0" width="760" height="552" rx="12" fill="#131720" stroke="#2c3344" stroke-width="1.5"/>
+  <text x="380" y="38" text-anchor="middle" fill="#f3f4f6" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Fixed-Income Cash Flows &amp; Types — Chapter 2 Map</text>
 
-  <!-- Pillar 1: Principal Repayment Schedules -->
-  <rect x="20" y="60" width="720" height="110" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.5"/>
-  <rect x="20" y="60" width="196" height="110" rx="10" fill="#1e3a5f"/>
-  <rect x="196" y="60" width="20" height="110" fill="#1e3a5f"/>
-  <text x="118" y="108" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">1. Principal</text>
-  <text x="118" y="132" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Schedules</text>
-  <text x="234" y="96" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Bullet (100% par at maturity)</text>
-  <text x="492" y="96" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Partial Amortizing (Balloon)</text>
-  <text x="234" y="138" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Fully Amortizing (Bal → $0)</text>
-  <text x="492" y="138" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Interest ↓ &amp; Principal ↑</text>
+  <!-- Pillar 1: Principal Schedules & Waterfall -->
+  <rect x="20" y="60" width="720" height="106" rx="10" fill="#1a202c" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="60" width="196" height="106" rx="10" fill="#1e3a5f"/>
+  <rect x="196" y="60" width="20" height="106" fill="#1e3a5f"/>
+  <text x="118" y="106" text-anchor="middle" fill="#93c5fd" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">1. Principal &amp;</text>
+  <text x="118" y="130" text-anchor="middle" fill="#bfdbfe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Waterfall</text>
+  <text x="234" y="96" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Bullet vs. Fully Amortizing</text>
+  <text x="488" y="96" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Partial Balloon Payment</text>
+  <text x="234" y="138" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Sinking Fund Early Call</text>
+  <text x="488" y="138" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Senior → Mezz → Junior</text>
 
-  <!-- Pillar 2: Early Retirement & Tranching -->
-  <rect x="20" y="186" width="720" height="110" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.5"/>
-  <rect x="20" y="186" width="196" height="110" rx="10" fill="#144336"/>
-  <rect x="196" y="186" width="20" height="110" fill="#144336"/>
-  <text x="118" y="234" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">2. Sinking Fund</text>
-  <text x="118" y="258" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">&amp; Waterfall</text>
-  <text x="234" y="222" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Sinking Fund Cuts Credit Risk</text>
-  <text x="492" y="222" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• ABS/MBS Waterfall Tiers</text>
-  <text x="234" y="264" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Early Call → Reinvest Risk</text>
-  <text x="492" y="264" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Senior → Mezz → Junior</text>
+  <!-- Pillar 2: Coupon Variants, ZCB & Inflation -->
+  <rect x="20" y="182" width="720" height="106" rx="10" fill="#1a202c" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="20" y="182" width="196" height="106" rx="10" fill="#144336"/>
+  <rect x="196" y="182" width="20" height="106" fill="#144336"/>
+  <text x="118" y="228" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">2. Coupons, ZCB</text>
+  <text x="118" y="252" text-anchor="middle" fill="#a7f3d0" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">&amp; Inflation</text>
+  <text x="234" y="218" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• FRNs, Step-Up, Credit-Link</text>
+  <text x="488" y="218" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• PIK Debt &amp; Green Bonds</text>
+  <text x="234" y="260" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Interest vs. Capital TIPS</text>
+  <text x="488" y="260" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Zero-Coupon &amp; Deferred</text>
 
-  <!-- Pillar 3: Variable & Contingent Coupons -->
-  <rect x="20" y="312" width="720" height="110" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.5"/>
-  <rect x="20" y="312" width="196" height="110" rx="10" fill="#4a3210"/>
-  <rect x="196" y="312" width="20" height="110" fill="#4a3210"/>
-  <text x="118" y="360" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">3. Variable &amp;</text>
-  <text x="118" y="384" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Contingent</text>
-  <text x="234" y="348" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• FRNs: MRR + Spread (bps)</text>
-  <text x="492" y="348" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Credit-Linked &amp; Lev. Loan</text>
-  <text x="234" y="390" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Step-Up Scheduled Rates</text>
-  <text x="492" y="390" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• PIK, Deferred &amp; TIPS</text>
+  <!-- Pillar 3: Embedded Options & Hybrids -->
+  <rect x="20" y="304" width="720" height="106" rx="10" fill="#1a202c" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="20" y="304" width="196" height="106" rx="10" fill="#4a3210"/>
+  <rect x="196" y="304" width="20" height="106" fill="#4a3210"/>
+  <text x="118" y="350" text-anchor="middle" fill="#fcd34d" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">3. Embedded</text>
+  <text x="118" y="374" text-anchor="middle" fill="#fde68a" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Options</text>
+  <text x="234" y="340" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Callable (Issuer, Price Cap)</text>
+  <text x="488" y="340" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Putable (Holder, Price Floor)</text>
+  <text x="234" y="382" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Convertibles (Ratio &amp; Value)</text>
+  <text x="488" y="382" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Warrants &amp; Bank CoCos</text>
+
+  <!-- Pillar 4: Geography, Form & Taxation -->
+  <rect x="20" y="426" width="720" height="106" rx="10" fill="#1a202c" stroke="#8b5cf6" stroke-width="1.5"/>
+  <rect x="20" y="426" width="196" height="106" rx="10" fill="#2e2252"/>
+  <rect x="196" y="426" width="20" height="106" fill="#2e2252"/>
+  <text x="118" y="472" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">4. Markets, Form</text>
+  <text x="118" y="496" text-anchor="middle" fill="#ddd6fe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">&amp; Taxation</text>
+  <text x="234" y="462" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Domestic, Foreign, Euro, Global</text>
+  <text x="488" y="462" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Bearer vs. Registered &amp; Sukuk</text>
+  <text x="234" y="504" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• Coupons, Munis &amp; Cap Gains</text>
+  <text x="488" y="504" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">• OID &amp; Premium Amortization</text>
 </svg>
