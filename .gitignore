@@ -1,11 +1,14 @@
-# 00_Inbox (PDFs, slides, transcripts) is tracked so the vault restores fully on a new machine
+# User PDFs & lecture drops (never overwrite or delete on revert)
+00_Inbox/
+*.pdf
 
 # Temporary processing artifacts & processed lecture archive
 _assets/chunks/
 _assets/previews/
 _assets/processed_slides/
 
-# Obsidian cache & mobile workspace state (desktop workspace.json is tracked for cross-laptop layout)
+# Volatile Obsidian pane/cursor state
+.obsidian/workspace.json
 .obsidian/workspace-mobile.json
 .obsidian/cache
 
