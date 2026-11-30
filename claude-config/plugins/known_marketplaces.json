@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/Danger_Zone/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-11-30T10:35:38.389Z"
+  },
+  "cursor-plugins": {
+    "source": {
+      "source": "github",
+      "repo": "cursor/plugins"
+    },
+    "installLocation": "/Users/Danger_Zone/.claude/plugins/marketplaces/cursor-plugins",
+    "lastUpdated": "2026-11-29T10:53:50.764Z"
+  }
+}

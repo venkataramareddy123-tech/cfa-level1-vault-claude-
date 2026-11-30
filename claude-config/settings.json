@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "cursor-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "cursor/plugins"
+      }
+    }
+  },
+  "theme": "dark",
+  "enabledPlugins": {
+    "pstack@cursor-plugins": true
+  }
+}

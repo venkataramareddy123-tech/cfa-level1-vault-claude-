@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "plugins": {
+    "pstack@cursor-plugins": [
+      {
+        "scope": "user",
+        "installPath": "/Users/Danger_Zone/.claude/plugins/cache/cursor-plugins/pstack/0.15.49",
+        "version": "0.15.49",
+        "installedAt": "2026-11-29T10:53:53.273Z",
+        "lastUpdated": "2026-11-29T10:53:53.273Z",
+        "gitCommitSha": "4d5593ed7f5d978ab643800443aad3d8c131d289"
+      }
+    ]
+  }
+}
